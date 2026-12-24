@@ -29,9 +29,20 @@ function jsonResponse(data, status = 200) {
     status,
     headers: {
       'Content-Type': 'application/json; charset=utf-8',
-      'Cache-Control': 'no-store'
+      'Cache-Control': 'no-store',
+      'X-Content-Type-Options': 'nosniff'
     }
   });
+}
+
+function isSameOrigin(request) {
+  const origin = request.headers.get('origin');
+  if (!origin) return true;
+  try {
+    return new URL(origin).host === new URL(request.url).host;
+  } catch {
+    return false;
+  }
 }
 
 function buildContents(history, question, file) {
@@ -91,6 +102,20 @@ export async function onRequestGet({ env }) {
 }
 
 export async function onRequestPost({ request, env }) {
+  if (!isSameOrigin(request)) {
+    return jsonResponse({ error: 'طلب غير مصرح به من نطاق خارجي.' }, 403);
+  }
+
+  const contentType = request.headers.get('content-type') || '';
+  if (!contentType.toLowerCase().includes('application/json')) {
+    return jsonResponse({ error: 'يجب إرسال البيانات بصيغة JSON.' }, 415);
+  }
+
+  const contentLength = Number(request.headers.get('content-length') || 0);
+  if (contentLength > 6_500_000) {
+    return jsonResponse({ error: 'حجم الطلب كبير جدًا.' }, 413);
+  }
+
   const apiKey = env && env.GEMINI_API_KEY;
   if (!apiKey) {
     return jsonResponse(

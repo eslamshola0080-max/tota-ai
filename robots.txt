@@ -1,2 +1,5 @@
 User-agent: *
-Disallow: /
+Allow: /
+Disallow: /api/
+
+Sitemap: https://eslamshola0080-max.github.io/tota-ai/sitemap.xml

@@ -73,8 +73,20 @@ function buildContents(history, question, file) {
   return contents;
 }
 
+function isSameOrigin(req) {
+  const origin = req.headers?.origin;
+  const host = req.headers?.host;
+  if (!origin || !host) return true;
+  try {
+    return new URL(origin).host === host;
+  } catch {
+    return false;
+  }
+}
+
 export default async function handler(req, res) {
   res.setHeader('Cache-Control', 'no-store');
+  res.setHeader('X-Content-Type-Options', 'nosniff');
 
   if (req.method === 'GET') {
     return res.status(200).json({
@@ -86,6 +98,20 @@ export default async function handler(req, res) {
 
   if (req.method !== 'POST') {
     return res.status(405).json({ error: 'Method not allowed' });
+  }
+
+  if (!isSameOrigin(req)) {
+    return res.status(403).json({ error: 'طلب غير مصرح به من نطاق خارجي.' });
+  }
+
+  const contentType = req.headers?.['content-type'] || '';
+  if (!contentType.toLowerCase().includes('application/json')) {
+    return res.status(415).json({ error: 'يجب إرسال البيانات بصيغة JSON.' });
+  }
+
+  const contentLength = Number(req.headers?.['content-length'] || 0);
+  if (contentLength > 6_500_000) {
+    return res.status(413).json({ error: 'حجم الطلب كبير جدًا.' });
   }
 
   const apiKey = process.env.GEMINI_API_KEY;
