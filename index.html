@@ -1,0 +1,4167 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#30245f">
+  <meta name="description" content="Tota AI — مساعد دراسي تفاعلي مخصص لتوتة في كلية التجارة جامعة طنطا مع اختبارات، جدول امتحانات بعداد تنازلي، خطة مذاكرة ومؤقت تركيز.">
+  <meta name="keywords" content="Tota AI, عالم توتة الدراسي, كلية التجارة جامعة طنطا, إدارة الأعمال, مبادئ الإدارة, مبادئ المحاسبة, الاقتصاد الجزئي, التسويق, حقوق الإنسان, الأساليب الكمية, كورس Python, اختبارات تفاعلية, eslamshola">
+  <meta name="author" content="eslamshola - إسلام شعلة">
+  <meta name="robots" content="index, follow">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="ar_EG">
+  <meta property="og:site_name" content="Tota AI">
+  <meta property="og:title" content="Tota AI | عالم توتة الدراسي">
+  <meta property="og:description" content="مساعد دراسي ذكي وتفاعلي لتوتة في كلية التجارة جامعة طنطا: اختبارات، جدول امتحانات بعدّاد تنازلي، خطة مذاكرة، مؤقت تركيز وشات ذكاء اصطناعي.">
+  <meta name="twitter:card" content="summary">
+  <meta name="twitter:title" content="Tota AI | عالم توتة الدراسي">
+  <meta name="twitter:description" content="مساعد دراسي ذكي وتفاعلي مع اختبارات، مؤقت تركيز وشات ذكاء اصطناعي.">
+  <link rel="canonical" href="https://tota-ai.vercel.app/">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "WebSite",
+    "name": "Tota AI | عالم توتة الدراسي",
+    "description": "مساعد دراسي تفاعلي لطلاب الفرقة الأولى كلية التجارة جامعة طنطا شعبة عربي، يشمل اختبارات، جدول امتحانات، خطة مذاكرة ومؤقت تركيز وشات ذكاء اصطناعي.",
+    "inLanguage": "ar-EG",
+    "author": {
+      "@type": "Person",
+      "name": "إسلام شعلة (eslamshola)"
+    }
+  }
+  </script>
+  <title>Tota AI | عالم توتة الدراسي</title>
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='18' fill='%2330245f'/%3E%3Ctext x='50%25' y='55%25' text-anchor='middle' dominant-baseline='middle' font-size='34'%3E%F0%9F%8E%93%3C/text%3E%3C/svg%3E">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --ink: #211b3d;
+      --ink-soft: #433b63;
+      --muted: #6c6684;
+      --purple: #6b52c4;
+      --purple-deep: #30245f;
+      --purple-hover: #5840b0;
+      --lav: #efeaff;
+      --lav-strong: #e2d9ff;
+      --pink: #fce8f1;
+      --pink-ink: #96385d;
+      --bg: #f6f4fb;
+      --surface: #ffffff;
+      --surface-soft: #faf9fe;
+      --line: #e9e5f3;
+      --green: #1e7c62;
+      --green-bg: #e7f6f1;
+      --green-line: #a7decb;
+      --red: #b43c52;
+      --red-bg: #fdecef;
+      --red-line: #f0b6c2;
+      --amber-bg: #fff8e6;
+      --amber-line: #f0ddb0;
+      --amber-ink: #72561a;
+      --shadow-sm: 0 4px 16px rgba(48, 36, 95, 0.05);
+      --shadow-md: 0 12px 32px rgba(48, 36, 95, 0.1);
+      --shadow-lg: 0 24px 70px rgba(23, 17, 45, 0.28);
+      --radius-lg: 22px;
+      --radius-md: 16px;
+      --radius-sm: 12px;
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      margin: 0;
+      color: var(--ink);
+      font-family: 'Cairo', 'Segoe UI', Tahoma, Arial, sans-serif;
+      line-height: 1.65;
+      background:
+        radial-gradient(circle at 8% 4%, rgba(238, 230, 255, 0.9) 0%, rgba(238, 230, 255, 0) 36%),
+        radial-gradient(circle at 92% 10%, rgba(252, 232, 241, 0.72) 0%, rgba(252, 232, 241, 0) 32%),
+        var(--bg);
+      min-height: 100vh;
+    }
+
+    button, input, textarea {
+      font: inherit;
+    }
+
+    button {
+      cursor: pointer;
+      border: 0;
+      transition: transform 0.16s ease, background-color 0.18s ease, border-color 0.18s ease, box-shadow 0.18s ease, opacity 0.18s ease;
+    }
+
+    button:active:not(:disabled) {
+      transform: translateY(1px) scale(0.99);
+    }
+
+    button:focus-visible,
+    input:focus-visible,
+    summary:focus-visible {
+      outline: 3px solid rgba(107, 82, 196, 0.35);
+      outline-offset: 2px;
+    }
+
+    .ltr {
+      direction: ltr;
+      unicode-bidi: isolate;
+      text-align: left;
+    }
+
+    .top-banner {
+      text-align: center;
+      background: var(--lav);
+      color: #4f3d96;
+      padding: 7px 14px;
+      font-size: 12.5px;
+      font-weight: 600;
+      border-bottom: 1px solid #e3dcf7;
+    }
+
+    .wrap {
+      max-width: 1140px;
+      margin: 0 auto;
+      padding: 22px 20px 32px;
+    }
+
+    /* Header */
+    .hero-header {
+      background: linear-gradient(125deg, #2d2159 0%, #523ea0 58%, #775ec7 100%);
+      color: #fff;
+      border-radius: 26px;
+      padding: 26px 30px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 18px;
+      box-shadow: 0 16px 38px rgba(48, 36, 95, 0.18);
+      position: relative;
+      overflow: hidden;
+    }
+
+    .hero-header::after {
+      content: "";
+      position: absolute;
+      inset-inline-start: -60px;
+      bottom: -80px;
+      width: 220px;
+      height: 220px;
+      border-radius: 50%;
+      background: radial-gradient(circle, rgba(252, 232, 241, 0.18) 0%, rgba(252, 232, 241, 0) 70%);
+      pointer-events: none;
+    }
+
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 14px;
+      position: relative;
+      z-index: 1;
+    }
+
+    .logo {
+      width: 54px;
+      height: 54px;
+      border-radius: 17px;
+      background: rgba(255, 255, 255, 0.18);
+      border: 1px solid rgba(255, 255, 255, 0.25);
+      display: grid;
+      place-items: center;
+      font-size: 27px;
+      flex-shrink: 0;
+    }
+
+    .hero-header h1 {
+      font-size: 27px;
+      line-height: 1.2;
+      margin: 0;
+      font-weight: 800;
+      letter-spacing: -0.01em;
+    }
+
+    .hero-header p {
+      margin: 3px 0 0;
+      color: #e9e2ff;
+      font-size: 14px;
+    }
+
+    .hero-tags {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      justify-content: flex-end;
+      position: relative;
+      z-index: 1;
+    }
+
+    .tag {
+      background: rgba(255, 255, 255, 0.16);
+      border: 1px solid rgba(255, 255, 255, 0.28);
+      padding: 7px 14px;
+      border-radius: 999px;
+      font-size: 13px;
+      font-weight: 600;
+      white-space: nowrap;
+    }
+
+    .tag-soft {
+      background: var(--lav);
+      color: #4f3d96;
+      border: 1px solid #dfd7f7;
+    }
+
+    /* Welcome strip */
+    .welcome {
+      margin: 20px 0 18px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 14px;
+      flex-wrap: wrap;
+    }
+
+    .welcome h2 {
+      margin: 0;
+      font-size: 22px;
+      font-weight: 800;
+      color: var(--ink);
+    }
+
+    .welcome p {
+      margin: 2px 0 0;
+      color: var(--muted);
+      font-size: 14px;
+    }
+
+    .welcome-badges {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      align-items: center;
+    }
+
+    .next-exam-pill {
+      background: var(--pink);
+      color: var(--pink-ink);
+      border: 1px solid #f5cde0;
+      padding: 7px 14px;
+      border-radius: 999px;
+      font-size: 13px;
+      font-weight: 700;
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+    }
+
+    /* Grid & Cards */
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(12, minmax(0, 1fr));
+      gap: 16px;
+      align-items: stretch;
+    }
+
+    .card {
+      background: var(--surface);
+      border: 1px solid var(--line);
+      border-radius: var(--radius-lg);
+      padding: 20px;
+      box-shadow: var(--shadow-sm);
+      display: flex;
+      flex-direction: column;
+    }
+
+    .col-3 { grid-column: span 3; }
+    .col-5 { grid-column: span 5; }
+    .col-6 { grid-column: span 6; }
+    .col-7 { grid-column: span 7; }
+    .col-12 { grid-column: span 12; }
+
+    .section-head {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 10px;
+      margin-bottom: 14px;
+      flex-wrap: wrap;
+    }
+
+    .section-title {
+      font-size: 17px;
+      font-weight: 800;
+      margin: 0;
+      color: var(--ink);
+      display: flex;
+      align-items: center;
+      gap: 7px;
+    }
+
+    .ai-badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 5px;
+      padding: 3px 9px;
+      border-radius: 999px;
+      font-size: 11.5px;
+      font-weight: 700;
+      background: #eceaf2;
+      color: var(--muted);
+      white-space: nowrap;
+    }
+
+    .ai-badge.online {
+      background: var(--green-bg);
+      color: var(--green);
+      border: 1px solid var(--green-line);
+    }
+
+    .ai-badge.offline {
+      background: var(--amber-bg);
+      color: var(--amber-ink);
+      border: 1px solid var(--amber-line);
+    }
+
+    .bubble.thinking {
+      color: var(--muted);
+      font-style: italic;
+    }
+
+    .section-sub {
+      font-size: 12px;
+      color: var(--muted);
+      font-weight: 600;
+    }
+
+    /* Stat cards */
+    .stat-card {
+      padding: 18px;
+      justify-content: space-between;
+    }
+
+    .stat-top {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      color: var(--muted);
+      font-size: 13px;
+      font-weight: 600;
+    }
+
+    .stat-icon {
+      width: 38px;
+      height: 38px;
+      display: grid;
+      place-items: center;
+      background: var(--lav);
+      border-radius: 12px;
+      font-size: 19px;
+      flex-shrink: 0;
+    }
+
+    .stat-num {
+      font-size: 28px;
+      line-height: 1.2;
+      font-weight: 800;
+      margin-top: 10px;
+      color: var(--ink);
+      font-variant-numeric: tabular-nums;
+    }
+
+    .stat-note {
+      font-size: 12px;
+      color: var(--muted);
+      margin-top: 2px;
+    }
+
+    /* Buttons */
+    .primary {
+      background: var(--purple);
+      color: #fff;
+      padding: 10px 16px;
+      border-radius: var(--radius-sm);
+      font-weight: 700;
+      font-size: 14px;
+      box-shadow: 0 6px 16px rgba(107, 82, 196, 0.22);
+    }
+
+    .primary:hover:not(:disabled) {
+      background: var(--purple-hover);
+      box-shadow: 0 8px 20px rgba(107, 82, 196, 0.28);
+    }
+
+    .secondary {
+      background: var(--lav);
+      color: #493792;
+      padding: 8px 13px;
+      border-radius: 11px;
+      font-weight: 700;
+      font-size: 13px;
+    }
+
+    .secondary:hover:not(:disabled) {
+      background: var(--lav-strong);
+    }
+
+    .ghost-btn {
+      background: transparent;
+      color: var(--muted);
+      padding: 6px 10px;
+      border-radius: 9px;
+      font-size: 12.5px;
+      font-weight: 700;
+    }
+
+    .ghost-btn:hover:not(:disabled) {
+      background: var(--surface-soft);
+      color: var(--ink);
+    }
+
+    .danger-btn {
+      background: var(--red-bg);
+      color: var(--red);
+      border: 1px solid var(--red-line);
+      padding: 8px 13px;
+      border-radius: 11px;
+      font-weight: 700;
+      font-size: 13px;
+    }
+
+    .danger-btn:hover:not(:disabled) {
+      background: #fadce2;
+    }
+
+    button:disabled {
+      opacity: 0.55;
+      cursor: not-allowed;
+      box-shadow: none;
+    }
+
+    /* Subject cards */
+    .subject-list {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 11px;
+    }
+
+    .python-grid {
+      display: grid;
+      grid-template-columns: repeat(4, minmax(0, 1fr));
+      gap: 10px;
+      margin-top: 12px;
+    }
+
+    .courses-top {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 12px;
+      margin-bottom: 12px;
+    }
+
+    .subject {
+      border: 1px solid var(--line);
+      border-radius: var(--radius-md);
+      padding: 15px 14px;
+      display: flex;
+      gap: 11px;
+      align-items: center;
+      background: var(--surface);
+      text-align: right;
+      color: var(--ink);
+      width: 100%;
+    }
+
+    .subject:hover {
+      border-color: #b7a8ec;
+      background: var(--surface-soft);
+      transform: translateY(-2px);
+      box-shadow: 0 8px 18px rgba(48, 36, 95, 0.07);
+    }
+
+    .subject .emoji {
+      width: 42px;
+      height: 42px;
+      border-radius: 13px;
+      background: var(--surface-soft);
+      border: 1px solid var(--line);
+      display: grid;
+      place-items: center;
+      font-size: 21px;
+      flex-shrink: 0;
+    }
+
+    .subject-info {
+      min-width: 0;
+      flex: 1;
+    }
+
+    .subject-info b.ltr {
+      text-align: right;
+    }
+
+    .subject b {
+      display: block;
+      font-size: 13.5px;
+      line-height: 1.35;
+      color: var(--ink);
+      word-break: break-word;
+    }
+
+    .subject small {
+      display: block;
+      color: var(--muted);
+      font-size: 12px;
+      margin-top: 2px;
+    }
+
+    .subject-meta {
+      font-size: 11px;
+      font-weight: 700;
+      color: var(--purple);
+      background: var(--lav);
+      padding: 3px 8px;
+      border-radius: 999px;
+      white-space: nowrap;
+      flex-shrink: 0;
+    }
+
+    /* Notes */
+    .note {
+      font-size: 12.5px;
+      color: var(--amber-ink);
+      background: var(--amber-bg);
+      border: 1px solid var(--amber-line);
+      border-radius: 12px;
+      padding: 10px 12px;
+      margin-top: auto;
+      line-height: 1.6;
+    }
+
+    .note-top-gap {
+      margin-top: 14px;
+    }
+
+    /* Exam list */
+    .exam-list {
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+    }
+
+    .exam-row {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+      padding: 10px 12px;
+      border: 1px solid var(--line);
+      border-radius: 13px;
+      background: var(--surface-soft);
+      flex-wrap: wrap;
+    }
+
+    .exam-row.soonest {
+      background: #fff6fa;
+      border-color: #f3c6da;
+    }
+
+    .exam-row.passed {
+      opacity: 0.68;
+    }
+
+    .exam-name {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      min-width: 0;
+      flex: 1 1 180px;
+    }
+
+    .exam-name b.ltr {
+      text-align: right;
+    }
+
+    .exam-name b {
+      font-size: 13.5px;
+      display: block;
+      line-height: 1.3;
+    }
+
+    .exam-name small {
+      display: block;
+      font-size: 11.5px;
+      color: var(--muted);
+    }
+
+    .exam-right {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      flex-wrap: wrap;
+      margin-inline-start: auto;
+    }
+
+    .exam-date {
+      font-size: 12.5px;
+      font-weight: 700;
+      color: var(--ink-soft);
+      font-variant-numeric: tabular-nums;
+    }
+
+    .countdown-badge {
+      font-size: 11.5px;
+      font-weight: 700;
+      padding: 3px 9px;
+      border-radius: 999px;
+      background: var(--lav);
+      color: #4f3d96;
+      white-space: nowrap;
+    }
+
+    .countdown-badge.urgent {
+      background: var(--pink);
+      color: var(--pink-ink);
+    }
+
+    .countdown-badge.today {
+      background: var(--green-bg);
+      color: var(--green);
+    }
+
+    .countdown-badge.done {
+      background: #eceaf2;
+      color: var(--muted);
+    }
+
+    /* Daily tasks */
+    .task-add-row {
+      display: flex;
+      gap: 8px;
+      margin-bottom: 12px;
+    }
+
+    .task-add-row input,
+    .chatrow input {
+      min-width: 0;
+      flex: 1;
+      border: 1px solid #dbd5ec;
+      border-radius: var(--radius-sm);
+      padding: 9px 12px;
+      background: var(--surface);
+      color: var(--ink);
+      font-size: 13.5px;
+    }
+
+    .task-add-row input:focus,
+    .chatrow input:focus {
+      border-color: var(--purple);
+      outline: none;
+      box-shadow: 0 0 0 3px rgba(107, 82, 196, 0.14);
+    }
+
+    .tasks-list {
+      display: flex;
+      flex-direction: column;
+      gap: 4px;
+    }
+
+    .task {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      padding: 9px 10px;
+      border-radius: 11px;
+      border-bottom: 1px solid var(--line);
+      transition: background-color 0.15s ease;
+    }
+
+    .task:last-child {
+      border-bottom: 0;
+    }
+
+    .task:hover {
+      background: var(--surface-soft);
+    }
+
+    .task-label {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      flex: 1;
+      min-width: 0;
+      cursor: pointer;
+    }
+
+    .task input[type="checkbox"] {
+      accent-color: var(--purple);
+      width: 18px;
+      height: 18px;
+      flex-shrink: 0;
+      cursor: pointer;
+    }
+
+    .task-text {
+      font-size: 14px;
+      word-break: break-word;
+    }
+
+    .task.done .task-text {
+      text-decoration: line-through;
+      color: #9e98b2;
+    }
+
+    .task-del {
+      background: transparent;
+      color: #a099b5;
+      width: 28px;
+      height: 28px;
+      border-radius: 8px;
+      display: grid;
+      place-items: center;
+      font-size: 14px;
+      flex-shrink: 0;
+    }
+
+    .task-del:hover {
+      background: var(--red-bg);
+      color: var(--red);
+    }
+
+    .progress {
+      height: 10px;
+      background: #eeeaf8;
+      border-radius: 999px;
+      overflow: hidden;
+      margin: 12px 0 8px;
+    }
+
+    .progress > i {
+      display: block;
+      height: 100%;
+      width: 0;
+      background: linear-gradient(90deg, #6b52c4, #cf7fb0);
+      border-radius: 999px;
+      transition: width 0.35s ease;
+    }
+
+    .task-footer {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 10px;
+      flex-wrap: wrap;
+    }
+
+    /* Chat */
+    .chatbox {
+      height: 265px;
+      overflow-y: auto;
+      background: var(--surface-soft);
+      border: 1px solid var(--line);
+      border-radius: var(--radius-md);
+      padding: 12px;
+      margin-bottom: 10px;
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+    }
+
+    .bubble {
+      max-width: 92%;
+      padding: 10px 13px;
+      border-radius: 15px;
+      font-size: 13.5px;
+      line-height: 1.65;
+      white-space: pre-line;
+      word-break: break-word;
+    }
+
+    .bubble.bot {
+      background: var(--lav);
+      color: var(--ink);
+      border-top-right-radius: 4px;
+      align-self: flex-start;
+    }
+
+    .bubble.user {
+      background: var(--pink);
+      color: var(--ink);
+      border-top-left-radius: 4px;
+      align-self: flex-end;
+    }
+
+    .bubble-code {
+      display: block;
+      margin-top: 8px;
+      padding: 9px 11px;
+      background: #241d42;
+      color: #f3efff;
+      border-radius: 10px;
+      font-family: 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace;
+      font-size: 12px;
+      line-height: 1.55;
+      white-space: pre;
+      overflow-x: auto;
+      direction: ltr;
+      text-align: left;
+    }
+
+    .bubble-choices {
+      display: flex;
+      flex-direction: column;
+      gap: 6px;
+      margin-top: 8px;
+    }
+
+    .bubble-choice-btn {
+      display: block;
+      width: 100%;
+      text-align: right;
+      background: #fff;
+      color: var(--ink);
+      border: 1px solid #d9d2ef;
+      border-radius: 10px;
+      padding: 8px 11px;
+      font-size: 13px;
+      font-weight: 600;
+    }
+
+    .bubble-choice-btn:hover {
+      background: #f5f2ff;
+      border-color: var(--purple);
+    }
+
+    .chat-actions-bar {
+      display: flex;
+      gap: 8px;
+      flex-wrap: wrap;
+      margin-bottom: 9px;
+    }
+
+    .chatrow {
+      display: flex;
+      gap: 8px;
+    }
+
+    /* Upload boxes */
+    .upload {
+      border: 1.5px dashed #c8bee8;
+      border-radius: var(--radius-md);
+      padding: 16px;
+      text-align: center;
+      background: var(--surface-soft);
+      transition: border-color 0.2s ease, background-color 0.2s ease;
+    }
+
+    .upload:hover {
+      border-color: var(--purple);
+      background: #f7f4ff;
+    }
+
+    .upload input[type="file"] {
+      max-width: 100%;
+      margin-top: 8px;
+      font-size: 12.5px;
+    }
+
+    .upload-compact {
+      margin-top: 10px;
+      padding: 11px 13px;
+      text-align: right;
+    }
+
+    .file-chips {
+      display: flex;
+      flex-direction: column;
+      gap: 7px;
+      margin-top: 12px;
+    }
+
+    .file-chip {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+      padding: 8px 11px;
+      background: var(--surface-soft);
+      border: 1px solid var(--line);
+      border-radius: 11px;
+      font-size: 13px;
+    }
+
+    .file-chip-info {
+      min-width: 0;
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+
+    .file-chip-name {
+      overflow: hidden;
+      text-overflow: ellipsis;
+      white-space: nowrap;
+      font-weight: 600;
+    }
+
+    .file-chip-size {
+      font-size: 11.5px;
+      color: var(--muted);
+      white-space: nowrap;
+    }
+
+    /* Progress dashboard */
+    .kpi-grid {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 10px;
+    }
+
+    .kpi-box {
+      background: var(--surface-soft);
+      border: 1px solid var(--line);
+      border-radius: 14px;
+      padding: 12px 10px;
+      text-align: center;
+    }
+
+    .kpi-box span {
+      display: block;
+      font-size: 12px;
+      color: var(--muted);
+      font-weight: 600;
+    }
+
+    .kpi-box b {
+      display: block;
+      font-size: 22px;
+      margin-top: 2px;
+      color: var(--ink);
+      font-variant-numeric: tabular-nums;
+    }
+
+    .kpi-box.good b { color: var(--green); }
+    .kpi-box.bad b { color: var(--red); }
+
+    .subject-stats-list {
+      display: flex;
+      flex-direction: column;
+      gap: 7px;
+      margin: 10px 0 12px;
+    }
+
+    .subject-stat-row {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 8px;
+      font-size: 12.5px;
+      padding: 6px 10px;
+      border-radius: 10px;
+      background: var(--surface-soft);
+      border: 1px solid var(--line);
+    }
+
+    .history-list {
+      display: flex;
+      flex-direction: column;
+      gap: 6px;
+      max-height: 185px;
+      overflow-y: auto;
+      margin-bottom: 12px;
+    }
+
+    .history-row {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 8px;
+      padding: 7px 10px;
+      border-radius: 10px;
+      border: 1px solid var(--line);
+      font-size: 12.5px;
+      flex-wrap: wrap;
+    }
+
+    .inline-confirm {
+      display: none;
+      align-items: center;
+      gap: 8px;
+      flex-wrap: wrap;
+      background: var(--red-bg);
+      border: 1px solid var(--red-line);
+      border-radius: 12px;
+      padding: 9px 12px;
+      margin-bottom: 10px;
+      font-size: 12.5px;
+      color: var(--red);
+      font-weight: 600;
+    }
+
+    .inline-confirm.open {
+      display: flex;
+    }
+
+    /* Timer */
+    .timer-modes {
+      display: flex;
+      justify-content: center;
+      gap: 6px;
+      flex-wrap: wrap;
+      margin-bottom: 10px;
+    }
+
+    .mode-pill {
+      background: var(--surface-soft);
+      color: var(--muted);
+      border: 1px solid var(--line);
+      padding: 6px 12px;
+      border-radius: 999px;
+      font-size: 12.5px;
+      font-weight: 700;
+    }
+
+    .mode-pill.active {
+      background: var(--lav);
+      color: var(--purple);
+      border-color: #c5b6f2;
+    }
+
+    .timer-display {
+      font-size: 48px;
+      line-height: 1.1;
+      font-weight: 800;
+      text-align: center;
+      margin: 10px 0 8px;
+      color: var(--purple-deep);
+      font-variant-numeric: tabular-nums;
+      letter-spacing: 0.03em;
+    }
+
+    .timer-controls {
+      display: flex;
+      justify-content: center;
+      gap: 8px;
+      flex-wrap: wrap;
+      margin-top: 12px;
+    }
+
+    .timer-meta {
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      gap: 12px;
+      flex-wrap: wrap;
+      margin-top: 12px;
+      font-size: 12.5px;
+      color: var(--muted);
+    }
+
+    .sound-toggle {
+      display: inline-flex;
+      align-items: center;
+      gap: 5px;
+      cursor: pointer;
+      font-weight: 600;
+    }
+
+    .sound-toggle input {
+      accent-color: var(--purple);
+      cursor: pointer;
+    }
+
+    /* Quick review question */
+    .quick-subject-badge {
+      display: inline-block;
+      background: var(--lav);
+      color: #4f3d96;
+      padding: 3px 10px;
+      border-radius: 999px;
+      font-size: 12px;
+      font-weight: 700;
+    }
+
+    .quick-question-text {
+      font-weight: 700;
+      font-size: 15.5px;
+      margin: 10px 0 12px;
+      line-height: 1.6;
+    }
+
+    .quiz-answer {
+      display: block;
+      width: 100%;
+      text-align: right;
+      padding: 10px 13px;
+      border: 1px solid var(--line);
+      border-radius: 12px;
+      background: var(--surface);
+      color: var(--ink);
+      margin: 7px 0;
+      font-size: 14px;
+      font-weight: 600;
+    }
+
+    .quiz-answer.ltr {
+      text-align: left;
+    }
+
+    .quiz-answer:hover:not(:disabled) {
+      background: var(--lav);
+      border-color: #c2b3f1;
+    }
+
+    .quiz-answer.correct {
+      background: var(--green-bg);
+      border-color: var(--green-line);
+      color: var(--green);
+    }
+
+    .quiz-answer.wrong {
+      background: var(--red-bg);
+      border-color: var(--red-line);
+      color: var(--red);
+    }
+
+    .quick-feedback {
+      margin-top: 10px;
+      padding: 10px 12px;
+      border-radius: 11px;
+      font-size: 13px;
+      background: var(--surface-soft);
+      border: 1px solid var(--line);
+      color: var(--muted);
+    }
+
+    .quick-feedback.ok {
+      background: var(--green-bg);
+      border-color: var(--green-line);
+      color: var(--green);
+    }
+
+    .quick-feedback.err {
+      background: var(--red-bg);
+      border-color: var(--red-line);
+      color: var(--red);
+    }
+
+    /* Collapsible syllabus */
+    details.syllabus-box {
+      background: var(--surface-soft);
+      border: 1px solid var(--line);
+      border-radius: 14px;
+      padding: 10px 14px;
+      margin-bottom: 10px;
+    }
+
+    details.syllabus-box summary {
+      cursor: pointer;
+      font-weight: 700;
+      font-size: 13.5px;
+      color: var(--purple-deep);
+      list-style: none;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 8px;
+    }
+
+    details.syllabus-box summary::-webkit-details-marker {
+      display: none;
+    }
+
+    details.syllabus-box summary::after {
+      content: "عرض التفاصيل ▾";
+      font-size: 12px;
+      color: var(--purple);
+      font-weight: 700;
+    }
+
+    details.syllabus-box[open] summary::after {
+      content: "إخفاء ▴";
+    }
+
+    .syllabus-content {
+      margin-top: 10px;
+      padding-top: 10px;
+      border-top: 1px solid var(--line);
+      font-size: 13px;
+      color: var(--ink-soft);
+      line-height: 1.75;
+    }
+
+    /* Quiz Modal */
+    .quiz-modal {
+      display: none;
+      position: fixed;
+      inset: 0;
+      background: rgba(23, 17, 45, 0.72);
+      backdrop-filter: blur(4px);
+      z-index: 90;
+      padding: 18px;
+      overflow-y: auto;
+    }
+
+    .quiz-modal.open {
+      display: flex;
+      align-items: flex-start;
+      justify-content: center;
+    }
+
+    .quiz-panel {
+      width: min(670px, 100%);
+      margin: 4vh auto;
+      background: #fff;
+      border-radius: 24px;
+      padding: 24px;
+      box-shadow: var(--shadow-lg);
+      animation: panelPop 0.22s ease both;
+    }
+
+    @keyframes panelPop {
+      from { opacity: 0; transform: translateY(10px) scale(0.985); }
+      to { opacity: 1; transform: translateY(0) scale(1); }
+    }
+
+    .quiz-head {
+      display: flex;
+      justify-content: space-between;
+      gap: 12px;
+      align-items: center;
+    }
+
+    .quiz-head h3 {
+      margin: 0;
+      font-size: 19px;
+      font-weight: 800;
+    }
+
+    .quiz-small {
+      color: var(--muted);
+      font-size: 12.5px;
+    }
+
+    .quiz-q-title {
+      font-size: 17px;
+      font-weight: 700;
+      margin: 14px 0 12px;
+      line-height: 1.55;
+    }
+
+    .quiz-option {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      width: 100%;
+      text-align: right;
+      background: #fff;
+      color: var(--ink);
+      border: 1.5px solid var(--line);
+      border-radius: 13px;
+      padding: 12px 14px;
+      margin: 9px 0;
+      font-size: 14.5px;
+      font-weight: 600;
+    }
+
+    .quiz-option.ltr {
+      text-align: left;
+    }
+
+    .quiz-option:hover:not(:disabled) {
+      border-color: var(--purple);
+      background: var(--surface-soft);
+    }
+
+    .quiz-option:disabled {
+      opacity: 1;
+      cursor: default;
+    }
+
+    .quiz-option.correct {
+      border-color: var(--green);
+      background: var(--green-bg);
+      color: var(--green);
+    }
+
+    .quiz-option.wrong {
+      border-color: var(--red);
+      background: var(--red-bg);
+      color: var(--red);
+    }
+
+    .opt-letter {
+      width: 28px;
+      height: 28px;
+      border-radius: 9px;
+      background: var(--surface-soft);
+      border: 1px solid var(--line);
+      display: grid;
+      place-items: center;
+      font-size: 13px;
+      font-weight: 800;
+      flex-shrink: 0;
+    }
+
+    .quiz-option.correct .opt-letter {
+      background: var(--green);
+      border-color: var(--green);
+      color: #fff;
+    }
+
+    .quiz-option.wrong .opt-letter {
+      background: var(--red);
+      border-color: var(--red);
+      color: #fff;
+    }
+
+    .quiz-result {
+      background: var(--surface-soft);
+      border: 1px solid var(--line);
+      border-radius: 16px;
+      padding: 16px;
+      margin-top: 14px;
+    }
+
+    .quiz-result.ok {
+      background: var(--green-bg);
+      border-color: var(--green-line);
+    }
+
+    .quiz-result.err {
+      background: #fff6f8;
+      border-color: #f3cbd6;
+    }
+
+    .mistakes-list {
+      margin: 12px 0 14px;
+      padding: 0;
+      list-style: none;
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+      max-height: 220px;
+      overflow-y: auto;
+    }
+
+    .mistake-item {
+      background: #fff;
+      border: 1px solid var(--line);
+      border-radius: 12px;
+      padding: 10px 12px;
+      font-size: 13px;
+    }
+
+    .mistake-item b {
+      display: block;
+      color: var(--ink);
+      margin-bottom: 3px;
+    }
+
+    .mistake-ans {
+      color: var(--green);
+      font-weight: 700;
+    }
+
+    /* Intro screen */
+    .intro-screen {
+      position: fixed;
+      inset: 0;
+      z-index: 1000;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 22px;
+      background: radial-gradient(circle at top, #59469a 0%, #21183f 65%, #17112d 100%);
+      color: #fff;
+      text-align: center;
+      transition: opacity 0.45s ease, visibility 0.45s ease;
+    }
+
+    .intro-screen.hide {
+      opacity: 0;
+      visibility: hidden;
+      pointer-events: none;
+    }
+
+    .intro-card {
+      width: min(520px, 100%);
+      padding: 34px 26px;
+      border: 1px solid rgba(255, 255, 255, 0.22);
+      border-radius: 28px;
+      background: linear-gradient(145deg, rgba(255, 255, 255, 0.11), rgba(255, 255, 255, 0.04));
+      box-shadow: 0 24px 80px rgba(0, 0, 0, 0.35);
+      backdrop-filter: blur(12px);
+      animation: introRise 0.65s ease both;
+    }
+
+    .intro-kicker {
+      display: inline-block;
+      padding: 6px 14px;
+      border: 1px solid rgba(255, 255, 255, 0.26);
+      border-radius: 999px;
+      color: #e9dcff;
+      font-size: 12px;
+      letter-spacing: 0.8px;
+      font-weight: 700;
+    }
+
+    .intro-logo {
+      font-size: 40px;
+      margin: 14px 0 4px;
+    }
+
+    .intro-title {
+      font-size: 34px;
+      font-weight: 800;
+      color: #f3ecff;
+      margin: 0;
+      letter-spacing: 0.02em;
+    }
+
+    .intro-card h2 {
+      font-size: 20px;
+      color: #f5d98b;
+      margin: 16px 0 4px;
+      font-weight: 700;
+    }
+
+    .intro-name {
+      font-size: 27px;
+      font-weight: 800;
+      color: #e6d7ff;
+      margin: 2px 0 10px;
+    }
+
+    .intro-card p {
+      font-size: 14px;
+      line-height: 1.85;
+      color: #e5def4;
+      margin: 8px 0;
+    }
+
+    .intro-credit {
+      margin: 18px 0 16px;
+      padding-top: 14px;
+      border-top: 1px solid rgba(255, 255, 255, 0.22);
+      color: #f5d98b;
+      font-size: 14px;
+      font-weight: 700;
+    }
+
+    .intro-enter {
+      background: linear-gradient(100deg, #c2a5f0, #f0bfd8);
+      color: #26194a;
+      padding: 11px 28px;
+      border-radius: 13px;
+      font-weight: 800;
+      font-size: 15px;
+      box-shadow: 0 10px 26px rgba(0, 0, 0, 0.24);
+    }
+
+    .intro-enter:hover {
+      transform: translateY(-1px);
+      filter: brightness(1.03);
+    }
+
+    @keyframes introRise {
+      from { opacity: 0; transform: translateY(18px) scale(0.98); }
+      to { opacity: 1; transform: translateY(0) scale(1); }
+    }
+
+    /* Toast notifications */
+    .toast-wrap {
+      position: fixed;
+      bottom: 20px;
+      left: 50%;
+      transform: translateX(-50%);
+      z-index: 1200;
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+      pointer-events: none;
+      width: min(92vw, 420px);
+    }
+
+    .toast {
+      background: #281e4f;
+      color: #fff;
+      padding: 11px 16px;
+      border-radius: 14px;
+      font-size: 13.5px;
+      font-weight: 600;
+      text-align: center;
+      box-shadow: 0 12px 30px rgba(23, 17, 45, 0.26);
+      animation: toastIn 0.25s ease both;
+    }
+
+    .toast.success {
+      background: var(--green);
+    }
+
+    @keyframes toastIn {
+      from { opacity: 0; transform: translateY(12px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+
+    /* Footer */
+    footer {
+      text-align: center;
+      color: var(--muted);
+      font-size: 12.5px;
+      padding: 24px 12px 10px;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      gap: 10px;
+      flex-wrap: wrap;
+    }
+
+    .footer-link {
+      background: transparent;
+      color: var(--purple);
+      font-weight: 700;
+      font-size: 12.5px;
+      text-decoration: underline;
+      text-underline-offset: 3px;
+      padding: 2px 4px;
+    }
+
+    /* Responsive */
+    @media (max-width: 980px) {
+      .col-7, .col-5 { grid-column: span 12; }
+      .python-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+    }
+
+    @media (max-width: 740px) {
+      .col-3 { grid-column: span 6; }
+      .col-6 { grid-column: span 12; }
+      .wrap { padding: 14px 12px 24px; }
+      .hero-header {
+        padding: 20px;
+        flex-direction: column;
+        align-items: flex-start;
+      }
+      .hero-tags { justify-content: flex-start; }
+      .subject-list,
+      .courses-top {
+        grid-template-columns: 1fr;
+      }
+      .python-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+      }
+      .timer-display {
+        font-size: 40px;
+      }
+      .quiz-panel {
+        padding: 18px;
+      }
+    }
+
+    @media (max-width: 440px) {
+      .python-grid { grid-template-columns: 1fr; }
+      .kpi-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 6px; }
+      .kpi-box { padding: 10px 6px; }
+      .kpi-box b { font-size: 18px; }
+    }
+  </style>
+</head>
+<body>
+  <!-- Intro / Credits Modal -->
+  <div class="intro-screen" id="introScreen" role="dialog" aria-modal="true" aria-label="تعريف بمطور الموقع">
+    <div class="intro-card">
+      <div class="intro-kicker">A SPECIAL PROJECT · TOTA AI</div>
+      <div class="intro-logo">✦</div>
+      <div class="intro-title">TOTA AI</div>
+      <h2>تم صنع هذا الموقع بواسطة</h2>
+      <div class="intro-name">المهندس شادو</div>
+      <p><strong style="color:#fff">المعروف باسم إسلام شعلة</strong></p>
+      <p>مطوّر ومهتم بهندسة البرمجيات وتصميم المواقع، شغوف بالتكنولوجيا وصناعة الأفكار الرقمية وتحويلها إلى تجارب مفيدة.</p>
+      <p>صاحب فكرة وتصميم مشروع Tota AI، الذي تم إعداده خصيصًا لمساعدة توتة في رحلتها الدراسية. 💜</p>
+      <div class="intro-credit">برمجة وتعديل: eslamshola</div>
+      <button class="intro-enter" id="introEnterBtn" type="button" onclick="closeIntro()">ابدئي رحلتك 💜</button>
+    </div>
+  </div>
+
+  <div class="top-banner" id="connectionBanner">Tota AI · اختبارات تفاعلية، جدول امتحانات بعدّاد تنازلي وحفظ تقدم على هذا الجهاز 💜</div>
+
+  <div class="wrap">
+    <header class="hero-header">
+      <div class="brand">
+        <div class="logo" aria-hidden="true">🎓</div>
+        <div>
+          <h1>Tota AI</h1>
+          <p>رفيق توتة الذكي في رحلة إدارة الأعمال</p>
+        </div>
+      </div>
+      <div class="hero-tags">
+        <div class="tag">كلية التجارة · جامعة طنطا · شعبة عربي</div>
+      </div>
+    </header>
+
+    <div class="welcome">
+      <div>
+        <h2>أهلًا يا توتة 💜</h2>
+        <p>خطوة صغيرة كل يوم تقرّبك من حلمك. نبدأ؟</p>
+      </div>
+      <div class="welcome-badges">
+        <span class="tag tag-soft">الفرقة الأولى · شعبة عربي</span>
+        <span class="next-exam-pill" id="nextExamPill">⏳ جاري حساب أقرب امتحان...</span>
+      </div>
+    </div>
+
+    <main class="grid">
+      <!-- Row 1: Stats (3 + 3 + 3 + 3 = 12) -->
+      <div class="card stat-card col-3">
+        <div class="stat-top"><span>مهام مكتملة</span><span class="stat-icon">✅</span></div>
+        <div class="stat-num" id="doneCount">0</div>
+        <div class="stat-note" id="doneNote">من إجمالي مهام اليوم</div>
+      </div>
+      <div class="card stat-card col-3">
+        <div class="stat-top"><span>مواد للمذاكرة</span><span class="stat-icon">📚</span></div>
+        <div class="stat-num">6</div>
+        <div class="stat-note">+ كورسي <bdi>English</bdi> و <bdi>Python</bdi></div>
+      </div>
+      <div class="card stat-card col-3">
+        <div class="stat-top"><span>جلسات اليوم</span><span class="stat-icon">⏱️</span></div>
+        <div class="stat-num" id="sessionCount">0</div>
+        <div class="stat-note">تتحفظ تلقائيًا لكل يوم</div>
+      </div>
+      <div class="card stat-card col-3">
+        <div class="stat-top"><span>إنجاز اليوم</span><span class="stat-icon">🌷</span></div>
+        <div class="stat-num" id="percent">0%</div>
+        <div class="stat-note" id="percentNote">كل إنجاز يستحق التقدير</div>
+      </div>
+
+      <!-- Row 2: Materials (7) + Assistant Chat (5) = 12 -->
+      <section class="card col-7" id="materialsSection">
+        <div class="section-head">
+          <h3 class="section-title">📖 مساحة المواد</h3>
+          <span class="section-sub">اضغطي على أي مادة لبدء اختبار سريع</span>
+        </div>
+        <div class="subject-list">
+          <button class="subject" type="button" onclick="openQuiz('management')">
+            <span class="emoji">🏢</span>
+            <span class="subject-info"><b class="ltr">Principles of Management</b><small>مبادئ الإدارة</small></span>
+            <span class="subject-meta">10 أسئلة</span>
+          </button>
+          <button class="subject" type="button" onclick="openQuiz('quant')">
+            <span class="emoji">📐</span>
+            <span class="subject-info"><b class="ltr">Quantitative Methods for Business</b><small>الأساليب الكمية للأعمال</small></span>
+            <span class="subject-meta">10 أسئلة</span>
+          </button>
+          <button class="subject" type="button" onclick="openQuiz('micro')">
+            <span class="emoji">📈</span>
+            <span class="subject-info"><b class="ltr">Microeconomics - Old and New</b><small>الاقتصاد الجزئي</small></span>
+            <span class="subject-meta">10 أسئلة</span>
+          </button>
+          <button class="subject" type="button" onclick="openQuiz('marketing')">
+            <span class="emoji">📣</span>
+            <span class="subject-info"><b class="ltr">Introduction to Marketing</b><small>مقدمة في التسويق</small></span>
+            <span class="subject-meta">10 أسئلة</span>
+          </button>
+          <button class="subject" type="button" onclick="openQuiz('rights')">
+            <span class="emoji">⚖️</span>
+            <span class="subject-info"><b class="ltr">Human Rights-BA</b><small>حقوق الإنسان</small></span>
+            <span class="subject-meta">10 أسئلة</span>
+          </button>
+          <button class="subject" type="button" onclick="openQuiz('accounting')">
+            <span class="emoji">🧮</span>
+            <span class="subject-info"><b class="ltr">Principles of Accounting 1</b><small>مبادئ المحاسبة 1</small></span>
+            <span class="subject-meta">10 أسئلة</span>
+          </button>
+        </div>
+        <div class="note" style="margin-top:auto">
+          الأسئلة الحالية تدريب تأسيسي عام (اختيار من متعدد وصح/خطأ) مع تفسير بعد كل إجابة، ويمكن تخصيصها لاحقًا بأسئلة محاضراتك الرسمية.
+        </div>
+      </section>
+
+      <section class="card col-5" id="chatSection">
+        <div class="section-head">
+          <h3 class="section-title">💬 اسألي مساعدك</h3>
+          <span class="ai-badge" id="aiStatusBadge">⏳ جاري التحقق...</span>
+        </div>
+        <div class="chatbox" id="chatbox">
+          <div class="bubble bot">أهلًا يا توتة! 💜 أنا مساعدك الدراسي التفاعلي. أقدر أشرح لك مفاهيم أساسية، أساعدك تختاري موضوع مذاكرة، وأفتحلك اختبارات. اضغطي «ابدئي المساعدة» علشان نحدد محتاجة إيه.</div>
+        </div>
+        <div class="chat-actions-bar">
+          <button class="secondary" type="button" onclick="startStudyGuide()">ابدئي المساعدة خطوة بخطوة</button>
+          <button class="ghost-btn" type="button" onclick="clearChat()">مسح المحادثة</button>
+        </div>
+        <div class="chatrow">
+          <input id="chatInput" type="text" placeholder="اكتبي سؤالك أو مصطلحًا دراسيًا هنا..." onkeydown="if(event.key==='Enter')sendChat()">
+          <button class="primary" id="sendBtn" type="button" onclick="sendChat()">إرسال</button>
+        </div>
+        <div class="upload upload-compact">
+          <div style="font-size:13px;font-weight:700">📷 اسألي عن صورة سؤال أو PDF (حتى 4 MB)</div>
+          <input type="file" id="studyFile" accept="image/png,image/jpeg,image/webp,application/pdf" onchange="previewStudyFile()">
+          <div id="filePreview" class="quiz-small" style="margin-top:6px">اختاري صورة أو ملف PDF علشان المساعد يشرحه أو يحلّه.</div>
+          <button class="secondary" id="sendFileBtn" type="button" onclick="sendStudyFile()" style="margin-top:8px" disabled>تحليل الملف بالذكاء الاصطناعي ✨</button>
+        </div>
+      </section>
+
+      <!-- Row 3: Exams Schedule (6) + Daily Plan (6) = 12 -->
+      <section class="card col-6" id="examsSection">
+        <div class="section-head">
+          <h3 class="section-title">🗓️ جدول امتحانات توتة</h3>
+          <span class="section-sub">عدّاد تنازلي تلقائي</span>
+        </div>
+        <div class="exam-list" id="examList"></div>
+        <div class="note note-top-gap">المواعيد بصيغة يوم/شهر/سنة من الجدول المرسل. راجعي الجدول الرسمي لو حصل أي تحديث.</div>
+      </section>
+
+      <section class="card col-6" id="planSection">
+        <div class="section-head">
+          <h3 class="section-title">📝 خطة مذاكرتي اليوم</h3>
+          <button class="ghost-btn" type="button" onclick="resetTaskChecks()">إلغاء تحديد الكل</button>
+        </div>
+        <div class="task-add-row">
+          <input id="newTaskInput" type="text" placeholder="أضيفي مهمة جديدة (مثل: مراجعة الفصل الثاني)..." onkeydown="if(event.key==='Enter')addTask()">
+          <button class="primary" type="button" onclick="addTask()">إضافة</button>
+        </div>
+        <div class="tasks-list" id="tasks"></div>
+        <div class="progress"><i id="progressBar"></i></div>
+        <div class="task-footer">
+          <small id="progressText" class="quiz-small">ابدئي بأول مهمة 🌱</small>
+          <small class="quiz-small">تُحفظ تلقائيًا على جهازك</small>
+        </div>
+      </section>
+
+      <!-- Row 4: Progress Dashboard (6) + Focus Timer (6) = 12 -->
+      <section class="card col-6" id="progressDashboard">
+        <div class="section-head">
+          <h3 class="section-title">📊 سجل نتائج توتة</h3>
+          <span class="section-sub">تتبع الأداء حسب المادة</span>
+        </div>
+        <div class="kpi-grid">
+          <div class="kpi-box good"><span>إجابات صحيحة</span><b id="totalCorrect">0</b></div>
+          <div class="kpi-box bad"><span>إجابات خاطئة</span><b id="totalWrong">0</b></div>
+          <div class="kpi-box"><span>اختبارات مكتملة</span><b id="totalTests">0</b></div>
+        </div>
+        <div class="progress"><i id="accuracyBar"></i></div>
+        <p id="accuracyText" class="quiz-small" style="margin:0 0 8px">ابدئي أول اختبار علشان يظهر تقدمك هنا.</p>
+        <div id="subjectProgress" class="subject-stats-list"></div>
+        <div style="font-size:13.5px;font-weight:700;margin:4px 0 6px">آخر الاختبارات</div>
+        <div id="quizHistory" class="history-list">
+          <div class="quiz-small">لا توجد نتائج بعد.</div>
+        </div>
+        <div class="inline-confirm" id="clearConfirmBox">
+          <span>متأكدة من مسح كل سجل النتائج؟</span>
+          <button class="danger-btn" type="button" onclick="confirmClearQuizHistory()">نعم، امسحي</button>
+          <button class="secondary" type="button" onclick="toggleClearConfirm(false)">إلغاء</button>
+        </div>
+        <div style="margin-top:auto">
+          <button class="secondary" id="clearHistoryBtn" type="button" onclick="toggleClearConfirm(true)">مسح سجل النتائج من هذا الجهاز</button>
+          <p class="note" style="margin-top:10px">الحفظ يتم على هذا المتصفح والجهاز. المزامنة بين أجهزة مختلفة تحتاج قاعدة بيانات وخادم.</p>
+        </div>
+      </section>
+
+      <section class="card col-6" id="timerSection">
+        <div class="section-head">
+          <h3 class="section-title">⏳ جلسة تركيز</h3>
+          <span class="section-sub" id="timerModeLabel">تركيز عميق</span>
+        </div>
+        <div class="timer-modes" role="tablist" aria-label="أنماط المؤقت">
+          <button class="mode-pill active" type="button" data-mode="focus" onclick="setTimerMode('focus')">تركيز 25د</button>
+          <button class="mode-pill" type="button" data-mode="short" onclick="setTimerMode('short')">استراحة 5د</button>
+          <button class="mode-pill" type="button" data-mode="long" onclick="setTimerMode('long')">راحة طويلة 15د</button>
+        </div>
+        <div class="timer-display ltr" id="timer">25:00</div>
+        <div class="progress" style="margin:6px 0 10px"><i id="timerBar"></i></div>
+        <div class="timer-controls">
+          <button class="primary" id="timerStartBtn" type="button" onclick="toggleTimer()">ابدئي</button>
+          <button class="secondary" type="button" onclick="resetTimer()">إعادة</button>
+        </div>
+        <div class="timer-meta">
+          <span id="timerStatus">جاهزة تبدئي جلسة جديدة؟ 🌷</span>
+          <label class="sound-toggle">
+            <input type="checkbox" id="soundToggle" checked>
+            صوت تنبيه هادي
+          </label>
+        </div>
+        <div class="note note-top-gap">كل جلسة تركيز (25 دقيقة) بتكتمل بتتحسب تلقائيًا في «جلسات اليوم» فوق وبتتحفظ حسب تاريخ اليوم.</div>
+      </section>
+
+      <!-- Row 5: Quick Review Question (6) + Lectures/Files (6) = 12 -->
+      <section class="card col-6" id="quickQuizSection">
+        <div class="section-head">
+          <h3 class="section-title">🧠 سؤال مراجعة سريع</h3>
+          <button class="secondary" type="button" onclick="nextQuickQuestion()">سؤال تاني ↻</button>
+        </div>
+        <div><span class="quick-subject-badge" id="quickSubject">مبادئ الإدارة</span></div>
+        <p class="quick-question-text" id="question"></p>
+        <div id="answers"></div>
+        <div class="quick-feedback" id="quizFeedback">اختاري إجابة وشوفي التفسير.</div>
+      </section>
+
+      <section class="card col-6" id="filesSection">
+        <div class="section-head">
+          <h3 class="section-title">📎 محاضراتي وملفاتي</h3>
+          <span class="section-sub">قائمة مراجعة سريعة</span>
+        </div>
+        <div class="upload">
+          <div style="font-weight:700;font-size:14px">اختاري ملفات المحاضرات أو الملخصات</div>
+          <div class="quiz-small">PDF · Word · PowerPoint · صور</div>
+          <input type="file" id="fileInput" accept=".pdf,.doc,.docx,.ppt,.pptx,.jpg,.jpeg,.png,.webp" multiple onchange="showFiles()">
+        </div>
+        <div id="fileList" class="file-chips">
+          <div class="quiz-small" style="text-align:center;margin-top:8px">لم يتم اختيار ملفات بعد.</div>
+        </div>
+        <div class="note note-top-gap">عرض الملفات هنا محلي للتحقق السريع؛ لا يتم رفعها لخادم أو تحليلها تلقائيًا بدون ربط خدمة تخزين/ذكاء اصطناعي.</div>
+      </section>
+
+      <!-- Row 6: Extra Courses (12) -->
+      <section class="card col-12" id="coursesSection">
+        <div class="section-head">
+          <h3 class="section-title">🌍 كورسات إضافية</h3>
+          <span class="section-sub">منفصلة عن مواد الكلية · اختاري اختبارًا أو موضوع Python للشرح</span>
+        </div>
+
+        <div class="courses-top">
+          <button class="subject" type="button" onclick="openQuiz('english')">
+            <span class="emoji">🇬🇧</span>
+            <span class="subject-info"><b>كورس اللغة الإنجليزية</b><small>مستوى مبتدئ · حروف وكلمات وقواعد ومحادثة</small></span>
+            <span class="subject-meta">اختبار 10 أسئلة</span>
+          </button>
+          <button class="subject" type="button" onclick="openQuiz('python')">
+            <span class="emoji">💻</span>
+            <span class="subject-info"><b>كورس البرمجة Python</b><small>كورس 40 ساعة · 12 موضوعًا على مستويين حسب مخطط EELU</small></span>
+            <span class="subject-meta">اختبار 12 سؤال</span>
+          </button>
+        </div>
+
+        <details class="syllabus-box">
+          <summary>📘 عرض خطة الإنجليزي ومخطط كورس Python الكامل (40 ساعة - EELU)</summary>
+          <div class="syllabus-content">
+            <p style="margin:0 0 10px"><b>خطة الإنجليزي للمبتدئين:</b> الحروف والنطق، الكلمات اليومية، تكوين الجمل، القواعد الأساسية، القراءة والاستماع والمحادثة.</p>
+            <b>خطة Python — المستوى الأول (Fundamentals, Control Flow &amp; Functions):</b><br>
+            1) Variables &amp; Data Types: Numbers, Strings, Booleans.<br>
+            2) String Manipulation: String Methods &amp; Formatting.<br>
+            3) Sequences &amp; Collections: Lists, List Methods &amp; Tuples.<br>
+            4) Sets &amp; Dictionaries: Sets, Set Methods &amp; Dictionaries.<br>
+            5) Operators &amp; Type Conversion: Arithmetic, Assignment, Comparison &amp; Membership.<br>
+            6) User Input &amp; Control Flow: Input &amp; Conditional Statements (IF).<br>
+            7) Loops &amp; Iteration: While Loop &amp; For Loop.<br>
+            8) Functions (Part 1): Defining &amp; Calling Functions in Python.<br><br>
+            <b>المستوى الثاني (Data Analysis &amp; Machine Learning Basics):</b><br>
+            9) Advanced Functions (Functions-2): Advanced Functional Concepts &amp; Reusability.<br>
+            10) Numerical Computing with NumPy: NumPy Fundamentals &amp; Arrays.<br>
+            11) Data Analysis &amp; Preparation: Pandas, Data Preprocessing &amp; Data Normalization.<br>
+            12) Visualization &amp; Machine Learning: Data Visualization, Basics on ML &amp; K-Means.
+          </div>
+        </details>
+
+        <div id="pythonTopics" class="python-grid">
+          <button class="subject" type="button" onclick="explainTopic('variables')"><span class="emoji">🔤</span><span class="subject-info"><b class="ltr">Variables &amp; Data Types</b><small>المتغيرات وأنواع البيانات</small></span></button>
+          <button class="subject" type="button" onclick="explainTopic('strings')"><span class="emoji">📝</span><span class="subject-info"><b class="ltr">String Manipulation</b><small>التعامل مع النصوص</small></span></button>
+          <button class="subject" type="button" onclick="explainTopic('lists')"><span class="emoji">📋</span><span class="subject-info"><b class="ltr">Lists &amp; Tuples</b><small>القوائم والصفوف الثابتة</small></span></button>
+          <button class="subject" type="button" onclick="explainTopic('sets')"><span class="emoji">🧺</span><span class="subject-info"><b class="ltr">Sets &amp; Dictionaries</b><small>المجموعات والقواميس</small></span></button>
+          <button class="subject" type="button" onclick="explainTopic('operators')"><span class="emoji">➗</span><span class="subject-info"><b class="ltr">Operators &amp; Conversion</b><small>المعاملات وتحويل الأنواع</small></span></button>
+          <button class="subject" type="button" onclick="explainTopic('if')"><span class="emoji">🔀</span><span class="subject-info"><b class="ltr">Input &amp; IF</b><small>الإدخال والشروط</small></span></button>
+          <button class="subject" type="button" onclick="explainTopic('loops')"><span class="emoji">🔁</span><span class="subject-info"><b class="ltr">Loops</b><small>حلقات التكرار</small></span></button>
+          <button class="subject" type="button" onclick="explainTopic('functions')"><span class="emoji">⚙️</span><span class="subject-info"><b class="ltr">Functions</b><small>الدوال</small></span></button>
+          <button class="subject" type="button" onclick="explainTopic('advanced')"><span class="emoji">🧩</span><span class="subject-info"><b class="ltr">Advanced Functions</b><small>الدوال المتقدمة</small></span></button>
+          <button class="subject" type="button" onclick="explainTopic('numpy')"><span class="emoji">🔢</span><span class="subject-info"><b class="ltr">NumPy</b><small>الحسابات والمصفوفات</small></span></button>
+          <button class="subject" type="button" onclick="explainTopic('pandas')"><span class="emoji">📊</span><span class="subject-info"><b class="ltr">Pandas</b><small>تحليل وتجهيز البيانات</small></span></button>
+          <button class="subject" type="button" onclick="explainTopic('ml')"><span class="emoji">🤖</span><span class="subject-info"><b class="ltr">Visualization &amp; ML</b><small>الرسوم والتعلم الآلي</small></span></button>
+        </div>
+      </section>
+    </main>
+
+    <footer>
+      <span>صُنع بحب لتوتة 💜 · Tota AI · برمجة وتعديل: eslamshola</span>
+      <button class="footer-link" type="button" onclick="openIntro()">عن مطوّر الموقع</button>
+    </footer>
+  </div>
+
+  <!-- Quiz Modal -->
+  <div class="quiz-modal" id="quizModal" role="dialog" aria-modal="true" aria-labelledby="quizTitle" onclick="if(event.target===this)closeQuiz()">
+    <div class="quiz-panel">
+      <div class="quiz-head">
+        <div>
+          <h3 id="quizTitle">اختبار سريع</h3>
+          <div class="quiz-small" id="quizProgress"></div>
+        </div>
+        <button class="secondary" type="button" onclick="closeQuiz()">إغلاق ✕</button>
+      </div>
+      <div class="progress"><i id="quizBar"></i></div>
+      <div id="quizBody"></div>
+      <div id="quizResult"></div>
+    </div>
+  </div>
+
+  <!-- Toast Container -->
+  <div class="toast-wrap" id="toastWrap" aria-live="polite"></div>
+
+  <script>
+    // =========================================================================
+    // Config & Storage Keys (kept compatible with existing saved quiz stats)
+    // =========================================================================
+    const BASE_TITLE = document.title;
+    const TOTA_STATS_KEY = 'totaQuizStats_v2';
+    const TOTA_TASKS_KEY = 'totaTasks_v2';
+    const TOTA_LEGACY_TASKS_KEY = 'totaTasks';
+    const TOTA_SESSIONS_KEY = 'totaSessions_v1';
+    const TOTA_INTRO_SESSION_KEY = 'totaIntroSeen';
+
+    // Optional future backend endpoint (e.g. Cloudflare Worker / Vercel Function).
+    // Never put private AI API keys directly inside this HTML file.
+    const STUDY_API_URL = '/api/study';
+
+    const DEFAULT_TASKS = [
+      'مراجعة محاضرة أو جزء من مادة',
+      'حل 5 أسئلة تدريبية',
+      'تلخيص أهم النقاط',
+      'مراجعة سريعة قبل إنهاء اليوم'
+    ];
+
+    const EXAM_SCHEDULE = [
+      { key: 'management', emoji: '📘', name: 'Principles of Management', ar: 'مبادئ الإدارة', date: '02/01/2027' },
+      { key: 'quant', emoji: '📐', name: 'Quantitative Methods for Business', ar: 'الأساليب الكمية للأعمال', date: '06/01/2027' },
+      { key: 'micro', emoji: '📈', name: 'Microeconomics - Old and New', ar: 'الاقتصاد الجزئي', date: '10/01/2027' },
+      { key: 'marketing', emoji: '📣', name: 'Intro. to Marketing', ar: 'مقدمة في التسويق', date: '13/01/2027' },
+      { key: 'rights', emoji: '⚖️', name: 'Human Rights-BA', ar: 'حقوق الإنسان', date: '17/01/2027' },
+      { key: 'accounting', emoji: '🧮', name: 'Principles of Accounting 1', ar: 'مبادئ المحاسبة 1', date: '21/01/2027' }
+    ];
+
+    // =========================================================================
+    // Data: Python Topics, Code Snippets & Full Quiz Bank (82 questions)
+    // =========================================================================
+    const topicHelp = {
+  "variables": [
+    "المتغيرات وأنواع البيانات",
+    "المتغير مكان بنحفظ فيه قيمة ونستخدمها بعدين. مثال: name = \"Tota\". أشهر الأنواع: int للأعداد الصحيحة، float للأعداد العشرية، str للنصوص، و bool للقيمتين True و False.",
+    "مثال بسيط: age = 19 يخزن الرقم 19 داخل متغير اسمه age."
+  ],
+  "strings": [
+    "التعامل مع النصوص",
+    "String يعني نص بين علامتي اقتباس. نقدر ندمج النصوص ونحوّل الحروف ونحسب طول النص. مثال: name.upper() يحوّل الحروف الإنجليزية إلى كبيرة، و len(name) يحسب عدد الحروف.",
+    "جربي: \"tota\".upper() والناتج TOTA."
+  ],
+  "lists": [
+    "القوائم والـ Tuples",
+    "List قائمة بنحط فيها أكتر من عنصر، ونقدر نضيف ونحذف ونعدّل. مثال: grades = [80, 90, 75]. أما Tuple فهي مجموعة مرتبة لا نعدّل عناصرها بعد إنشائها عادةً.",
+    "القائمة مناسبة لدرجات الطالبة لأننا قد نضيف درجة أو نعدّلها."
+  ],
+  "sets": [
+    "Sets & Dictionaries",
+    "Set مجموعة عناصر غير مكررة، مفيدة لإزالة التكرار. Dictionary قاموس بيخزن بيانات على شكل مفتاح وقيمة، مثل student = {\"name\":\"Tota\", \"level\":1}.",
+    "في القاموس نطلب القيمة باستخدام المفتاح: student[\"name\"]."
+  ],
+  "operators": [
+    "المعاملات وتحويل الأنواع",
+    "المعاملات رموز بتنّفذ عمليات: + للجمع، * للضرب، == للمقارنة. تحويل النوع يغيّر شكل القيمة، مثل int(\"5\") لتحويل النص \"5\" إلى عدد صحيح.",
+    "خدي بالك: = لإسناد قيمة، و == لمقارنة قيمتين."
+  ],
+  "if": [
+    "الإدخال والشروط IF",
+    "input() تستقبل قيمة من المستخدم. if تختبر شرطًا: لو الشرط صحيح تنفّذ أمرًا، وممكن نستخدم else للحالة الأخرى.",
+    "مثال: if grade >= 50: print(\"ناجحة\") else: print(\"حاولي مرة أخرى\")."
+  ],
+  "loops": [
+    "Loops - حلقات التكرار",
+    "الحلقة بتكرر تنفيذ أوامر بدل ما نكتبها كل مرة. for مناسبة للمرور على عناصر مجموعة، و while تستمر طالما الشرط صحيح.",
+    "مثال: for n in [1,2,3]: print(n) تطبع الأرقام واحدًا واحدًا."
+  ],
+  "functions": [
+    "Functions - الدوال",
+    "الدالة مجموعة أوامر بنسميها ونقدر نستخدمها كلما احتجنا. نعرّفها بكلمة def، وممكن تستقبل مدخلات وترجع نتيجة باستخدام return.",
+    "مثال: def add(a,b): return a+b ثم add(2,3) نتيجتها 5."
+  ],
+  "advanced": [
+    "الدوال المتقدمة",
+    "الجزء ده بيتوسع في إعادة استخدام الدوال وتنظيمها وتمرير الدوال كقيم وبعض الأساليب المرنة. الهدف كتابة برنامج منظم وتقليل تكرار الكود.",
+    "ابدئي بفهم الدوال العادية جيدًا قبل الانتقال للموضوع ده."
+  ],
+  "numpy": [
+    "NumPy",
+    "مكتبة Python للحسابات العددية والتعامل السريع مع المصفوفات والأرقام. Array هي مجموعة بيانات مرتبة نقدر نعمل عليها عمليات حسابية بسهولة.",
+    "مثال توضيحي: مصفوفة درجات طلاب، ونحسب متوسط الدرجات باستخدام أدوات NumPy."
+  ],
+  "pandas": [
+    "Pandas",
+    "مكتبة لتحليل البيانات وتنظيمها في جداول. DataFrame يشبه جدول Excel فيه صفوف وأعمدة، ونقدر ننظف البيانات ونرتبها ونلخصها.",
+    "مفيدة مثلًا لتحليل جدول مبيعات أو درجات طلاب."
+  ],
+  "ml": [
+    "التصور البياني والتعلم الآلي",
+    "التصور البياني يحوّل الأرقام لرسوم تساعدنا نفهمها. التعلم الآلي يجعل الكمبيوتر يتعلم أنماطًا من البيانات. K-Means طريقة لتجميع العناصر المتشابهة في مجموعات.",
+    "مثال: تقسيم العملاء لمجموعات حسب سلوك الشراء، بعد تجهيز البيانات."
+  ]
+};
+
+    const pythonSnippets = {
+  "variables": "name = \"Tota\"\nage = 19\ngpa = 3.8\nis_ready = True",
+  "strings": "name = \"tota\"\nprint(name.upper())  # TOTA\nprint(len(name))     # 4",
+  "lists": "grades = [80, 90, 75]\ngrades.append(95)\ncoords = (10, 20)  # Tuple",
+  "sets": "unique_nums = {1, 2, 2, 3}  # {1, 2, 3}\nstudent = {\"name\": \"Tota\", \"level\": 1}\nprint(student[\"name\"])",
+  "operators": "num = int(\"5\") + 3\nprint(num == 8)  # True",
+  "if": "grade = 75\nif grade >= 50:\n    print(\"ناجحة\")\nelse:\n    print(\"حاولي مرة أخرى\")",
+  "loops": "for n in [1, 2, 3]:\n    print(n)",
+  "functions": "def add(a, b):\n    return a + b\n\nprint(add(2, 3))  # 5",
+  "advanced": "def greet(name, msg=\"أهلًا\"):\n    return f\"{msg} يا {name}\"\n\nprint(greet(\"توتة\"))",
+  "numpy": "import numpy as np\ngrades = np.array([80, 90, 70])\nprint(grades.mean())  # 80.0",
+  "pandas": "import pandas as pd\ndf = pd.DataFrame({\"name\": [\"Tota\"], \"score\": [95]})\nprint(df.head())",
+  "ml": "from sklearn.cluster import KMeans\n# تقسيم البيانات لمجموعات متشابهة\nmodel = KMeans(n_clusters=3)"
+};
+
+    const quizBank = {
+  "management": {
+    "title": "مبادئ الإدارة",
+    "items": [
+      [
+        "ما المقصود بالتخطيط؟",
+        [
+          "تحديد الأهداف وطرق تحقيقها",
+          "تسجيل العمليات المالية",
+          "بيع المنتجات فقط",
+          "تعيين الأسعار فقط"
+        ],
+        0,
+        "التخطيط يحدد ما نريد الوصول إليه وكيفية الوصول."
+      ],
+      [
+        "أي وظيفة إدارية تتابع الأداء وتقارنه بالخطة؟",
+        [
+          "التنظيم",
+          "الرقابة",
+          "التوجيه",
+          "التوظيف"
+        ],
+        1,
+        "الرقابة تقيس الأداء وتقارنه بالمعايير والخطط."
+      ],
+      [
+        "التنظيم الإداري يهتم أساسًا بـ؟",
+        [
+          "توزيع الأعمال والمسؤوليات",
+          "إعداد الإعلانات",
+          "حساب الضرائب فقط",
+          "تحديد أذواق العملاء"
+        ],
+        0,
+        "التنظيم يوزع المهام والسلطات والمسؤوليات."
+      ],
+      [
+        "أي مما يلي يُعد من وظائف الإدارة الأساسية؟",
+        [
+          "التخطيط",
+          "التصوير",
+          "التغليف",
+          "البيع الشخصي فقط"
+        ],
+        0,
+        "التخطيط من الوظائف الإدارية الأساسية."
+      ],
+      [
+        "صح أم خطأ: التنظيم يحدد العلاقات والمسؤوليات داخل المؤسسة.",
+        [
+          "صح",
+          "خطأ"
+        ],
+        0,
+        "العبارة صحيحة؛ التنظيم يوضح توزيع الأعمال والمسؤوليات."
+      ],
+      [
+        "التوجيه الإداري يرتبط أكثر بـ؟",
+        [
+          "قيادة العاملين وتحفيزهم",
+          "إعداد الميزانية فقط",
+          "تسجيل المخزون فقط",
+          "إلغاء الاتصال"
+        ],
+        0,
+        "التوجيه يشمل القيادة والتحفيز والاتصال."
+      ],
+      [
+        "صح أم خطأ: الرقابة تساعد على اكتشاف الانحرافات عن الخطة.",
+        [
+          "صح",
+          "خطأ"
+        ],
+        0,
+        "الرقابة تقارن الأداء الفعلي بالمخطط."
+      ],
+      [
+        "ما المقصود بالكفاءة؟",
+        [
+          "استخدام الموارد بأفضل صورة وتقليل الهدر",
+          "زيادة التكاليف دائمًا",
+          "تجاهل الوقت",
+          "عدم تحديد الأهداف"
+        ],
+        0,
+        "الكفاءة تعني حسن استخدام الموارد."
+      ],
+      [
+        "أي مستوى إداري يهتم غالبًا بالأهداف طويلة الأجل؟",
+        [
+          "الإدارة العليا",
+          "الإدارة الإشرافية فقط",
+          "العمال",
+          "العملاء"
+        ],
+        0,
+        "الإدارة العليا تضع التوجهات والاستراتيجيات العامة."
+      ],
+      [
+        "صح أم خطأ: التفويض يعني إسناد بعض الصلاحيات والمهام للآخرين.",
+        [
+          "صح",
+          "خطأ"
+        ],
+        0,
+        "التفويض نقل بعض الصلاحيات لإنجاز العمل مع بقاء المسؤولية العامة."
+      ]
+    ]
+  },
+  "quant": {
+    "title": "الأساليب الكمية للأعمال",
+    "items": [
+      [
+        "ما ناتج 15 + 27؟",
+        [
+          "32",
+          "42",
+          "43",
+          "52"
+        ],
+        1,
+        "15 + 27 = 42."
+      ],
+      [
+        "إذا كان المتوسط الحسابي للقيم 2 و4 و6، فما المتوسط؟",
+        [
+          "3",
+          "4",
+          "5",
+          "6"
+        ],
+        1,
+        "المتوسط = مجموع القيم ÷ عددها = 12 ÷ 3 = 4."
+      ],
+      [
+        "ما النسبة المئوية التي تمثل 25 من 100؟",
+        [
+          "15%",
+          "20%",
+          "25%",
+          "30%"
+        ],
+        2,
+        "25 من 100 تساوي 25%."
+      ],
+      [
+        "ما ناتج 8 × 7؟",
+        [
+          "54",
+          "56",
+          "64",
+          "48"
+        ],
+        1,
+        "8 × 7 = 56."
+      ],
+      [
+        "إذا كان مجموع 4 قيم يساوي 40، فما المتوسط؟",
+        [
+          "8",
+          "9",
+          "10",
+          "12"
+        ],
+        2,
+        "المتوسط = 40 ÷ 4 = 10."
+      ],
+      [
+        "صح أم خطأ: الوسيط هو القيمة التي تقع في منتصف البيانات بعد ترتيبها.",
+        [
+          "صح",
+          "خطأ"
+        ],
+        0,
+        "هذا هو تعريف الوسيط."
+      ],
+      [
+        "ما قيمة 15% من 200؟",
+        [
+          "15",
+          "20",
+          "30",
+          "45"
+        ],
+        2,
+        "200 × 0.15 = 30."
+      ],
+      [
+        "إذا زادت قيمة من 50 إلى 60، فما مقدار الزيادة؟",
+        [
+          "5",
+          "10",
+          "15",
+          "20"
+        ],
+        1,
+        "مقدار الزيادة = 60 − 50 = 10."
+      ],
+      [
+        "صح أم خطأ: الاحتمال لا يقل عن صفر ولا يزيد على واحد.",
+        [
+          "صح",
+          "خطأ"
+        ],
+        0,
+        "الاحتمال يقع بين 0 و1 شاملًا الطرفين."
+      ],
+      [
+        "ما ناتج 3²؟",
+        [
+          "6",
+          "8",
+          "9",
+          "12"
+        ],
+        2,
+        "3 × 3 = 9."
+      ]
+    ]
+  },
+  "micro": {
+    "title": "الاقتصاد الجزئي",
+    "items": [
+      [
+        "ينص قانون الطلب غالبًا على علاقة ماذا بين السعر والكمية المطلوبة؟",
+        [
+          "طردية",
+          "عكسية",
+          "لا توجد علاقة",
+          "متساوية دائمًا"
+        ],
+        1,
+        "مع ثبات العوامل الأخرى، ارتفاع السعر يقلل الكمية المطلوبة غالبًا."
+      ],
+      [
+        "ما المقصود بتكلفة الفرصة البديلة؟",
+        [
+          "سعر السلعة فقط",
+          "أفضل بديل تم التخلي عنه",
+          "إجمالي الإيرادات",
+          "الضريبة المدفوعة"
+        ],
+        1,
+        "هي قيمة أفضل خيار بديل تم التخلي عنه عند اتخاذ القرار."
+      ],
+      [
+        "إذا زاد الطلب مع ثبات العرض، ماذا يحدث للسعر التوازني غالبًا؟",
+        [
+          "يرتفع",
+          "ينخفض",
+          "يظل صفرًا",
+          "يختفي السوق"
+        ],
+        0,
+        "زيادة الطلب مع ثبات العرض ترفع السعر التوازني غالبًا."
+      ],
+      [
+        "ما المقصود بالمنفعة في الاقتصاد؟",
+        [
+          "قدرة السلعة على إشباع حاجة",
+          "تكلفة الإنتاج فقط",
+          "عدد العمال",
+          "قيمة الضريبة"
+        ],
+        0,
+        "المنفعة تعبر عن الإشباع الذي يحصل عليه المستهلك."
+      ],
+      [
+        "صح أم خطأ: منحنى الطلب يميل غالبًا إلى أسفل من اليسار إلى اليمين.",
+        [
+          "صح",
+          "خطأ"
+        ],
+        0,
+        "لأن العلاقة بين السعر والكمية المطلوبة عكسية غالبًا."
+      ],
+      [
+        "ما الذي يوضحه سعر التوازن؟",
+        [
+          "السعر الذي تتساوى عنده الكمية المطلوبة والمعروضة",
+          "أعلى سعر ممكن دائمًا",
+          "تكلفة المصنع فقط",
+          "الضريبة"
+        ],
+        0,
+        "يتحقق التوازن عند تساوي العرض والطلب."
+      ],
+      [
+        "إذا زاد العرض مع ثبات الطلب، يميل سعر التوازن إلى؟",
+        [
+          "الانخفاض",
+          "الارتفاع",
+          "الثبات دائمًا",
+          "الصفر حتمًا"
+        ],
+        0,
+        "زيادة العرض مع ثبات الطلب تضغط على السعر للانخفاض."
+      ],
+      [
+        "صح أم خطأ: السلعة البديلة يمكن أن تحل محل سلعة أخرى في الاستهلاك.",
+        [
+          "صح",
+          "خطأ"
+        ],
+        0,
+        "مثل الشاي والقهوة لدى بعض المستهلكين."
+      ],
+      [
+        "ما المقصود بالطلب؟",
+        [
+          "الرغبة والقدرة على الشراء عند أسعار مختلفة",
+          "الرغبة فقط دون قدرة",
+          "المعروض في المخازن",
+          "الإنتاج السنوي"
+        ],
+        0,
+        "الطلب يجمع الرغبة والقدرة على الشراء."
+      ],
+      [
+        "أي عامل قد يغيّر الطلب على سلعة؟",
+        [
+          "دخل المستهلك",
+          "لون دفتر المحاسبة",
+          "عدد صفحات الكتاب",
+          "اسم الشركة فقط"
+        ],
+        0,
+        "دخل المستهلك من محددات الطلب."
+      ]
+    ]
+  },
+  "marketing": {
+    "title": "مقدمة في التسويق",
+    "items": [
+      [
+        "ما الهدف الأساسي من التسويق؟",
+        [
+          "فهم احتياجات العملاء وتقديم قيمة",
+          "زيادة المخزون فقط",
+          "تقليل التواصل مع العملاء",
+          "إيقاف المنافسة"
+        ],
+        0,
+        "التسويق يركز على فهم احتياجات العملاء وتقديم قيمة لهم."
+      ],
+      [
+        "أي مما يلي أحد عناصر المزيج التسويقي التقليدي 4Ps؟",
+        [
+          "المنتج",
+          "الطقس",
+          "الموقع الجغرافي للدولة",
+          "عدد الموظفين فقط"
+        ],
+        0,
+        "العناصر التقليدية هي المنتج والسعر والمكان والترويج."
+      ],
+      [
+        "تقسيم السوق يعني؟",
+        [
+          "تجميع العملاء المتشابهين في شرائح",
+          "إلغاء أبحاث السوق",
+          "بيع منتج واحد للجميع بالضرورة",
+          "تحديد الأرباح فقط"
+        ],
+        0,
+        "تقسيم السوق يجمع العملاء ذوي الاحتياجات أو الخصائص المتشابهة."
+      ],
+      [
+        "ما المقصود بالعلامة التجارية؟",
+        [
+          "اسم أو رمز يميز عرض المنشأة",
+          "فاتورة الشراء فقط",
+          "مخزن الشركة",
+          "خطة الإنتاج فقط"
+        ],
+        0,
+        "العلامة تساعد على تمييز المنتج أو الخدمة."
+      ],
+      [
+        "صح أم خطأ: الترويج أحد عناصر المزيج التسويقي 4Ps.",
+        [
+          "صح",
+          "خطأ"
+        ],
+        0,
+        "العناصر هي المنتج والسعر والمكان والترويج."
+      ],
+      [
+        "ما المقصود بالسعر؟",
+        [
+          "المبلغ الذي يدفعه العميل مقابل المنتج",
+          "عدد العاملين",
+          "مكان التخزين",
+          "حجم الإعلان"
+        ],
+        0,
+        "السعر هو المقابل النقدي للمنتج أو الخدمة."
+      ],
+      [
+        "أبحاث التسويق تساعد على؟",
+        [
+          "فهم السوق والعملاء",
+          "إلغاء المنافسة نهائيًا",
+          "ضمان الربح دائمًا",
+          "إيقاف تطوير المنتج"
+        ],
+        0,
+        "الأبحاث توفر معلومات تدعم القرارات التسويقية."
+      ],
+      [
+        "صح أم خطأ: تقسيم السوق يساعد على توجيه العروض لشرائح مناسبة.",
+        [
+          "صح",
+          "خطأ"
+        ],
+        0,
+        "التقسيم يحدد مجموعات ذات احتياجات متقاربة."
+      ],
+      [
+        "ما المقصود بالعميل المستهدف؟",
+        [
+          "الفئة التي توجه لها المنشأة عرضها التسويقي",
+          "كل الشركات المنافسة",
+          "المورد فقط",
+          "موظف الحسابات"
+        ],
+        0,
+        "هو الجمهور الذي تستهدفه جهود التسويق."
+      ],
+      [
+        "أي مما يلي مثال على ترويج المبيعات؟",
+        [
+          "خصم لفترة محدودة",
+          "تغيير عنوان الشركة",
+          "تسجيل قيد يومية",
+          "تعيين محاسب"
+        ],
+        0,
+        "الخصومات المؤقتة من أدوات ترويج المبيعات."
+      ]
+    ]
+  },
+  "rights": {
+    "title": "حقوق الإنسان",
+    "items": [
+      [
+        "أي عبارة تصف حقوق الإنسان بصورة عامة؟",
+        [
+          "حقوق أساسية لكل إنسان",
+          "امتياز لفئة واحدة فقط",
+          "حقوق تُشترى بالمال",
+          "حقوق مرتبطة بمهنة واحدة"
+        ],
+        0,
+        "حقوق الإنسان حقوق أساسية ملازمة للإنسان دون تمييز."
+      ],
+      [
+        "ما المبدأ الذي يعني معاملة الأشخاص دون تمييز غير مبرر؟",
+        [
+          "المساواة",
+          "الاحتكار",
+          "العقوبة",
+          "الملكية"
+        ],
+        0,
+        "المساواة تعني التمتع بالحقوق دون تمييز غير مبرر."
+      ],
+      [
+        "أي مما يلي مثال على حق مدني أساسي؟",
+        [
+          "حرية التعبير ضمن القانون",
+          "احتكار التجارة",
+          "إعفاء الجميع من القوانين",
+          "فرض رأي واحد"
+        ],
+        0,
+        "حرية التعبير من الحقوق المدنية مع مراعاة القيود القانونية المشروعة."
+      ],
+      [
+        "صح أم خطأ: الكرامة الإنسانية أساس مهم لفكرة حقوق الإنسان.",
+        [
+          "صح",
+          "خطأ"
+        ],
+        0,
+        "الكرامة الإنسانية من المبادئ الأساسية لحقوق الإنسان."
+      ],
+      [
+        "أي وثيقة دولية أُعلنت عام 1948؟",
+        [
+          "الإعلان العالمي لحقوق الإنسان",
+          "ميثاق الأمم المتحدة فقط",
+          "اتفاقية باريس للمناخ",
+          "اتفاقية التجارة"
+        ],
+        0,
+        "اعتمد الإعلان العالمي لحقوق الإنسان عام 1948."
+      ],
+      [
+        "ما معنى عدم التمييز؟",
+        [
+          "عدم حرمان شخص من حق بسبب صفة غير مبررة",
+          "منح الحقوق للأغنياء فقط",
+          "اختلاف الحقوق حسب المهنة",
+          "إلغاء المساواة"
+        ],
+        0,
+        "عدم التمييز مبدأ أساسي في حماية الحقوق."
+      ],
+      [
+        "صح أم خطأ: الحق في التعليم من الحقوق الأساسية.",
+        [
+          "صح",
+          "خطأ"
+        ],
+        0,
+        "التعليم حق أساسي معترف به دوليًا."
+      ],
+      [
+        "أي مما يلي مثال على مسؤولية الفرد؟",
+        [
+          "احترام حقوق الآخرين والقانون",
+          "منع الآخرين من التعبير",
+          "إتلاف الممتلكات العامة",
+          "التمييز بين الناس"
+        ],
+        0,
+        "احترام حقوق الآخرين من المسؤوليات المجتمعية."
+      ],
+      [
+        "ما المقصود بسيادة القانون؟",
+        [
+          "خضوع الجميع للقانون",
+          "خضوع فئة واحدة فقط",
+          "عدم وجود قواعد",
+          "تطبيق القانون حسب الثروة"
+        ],
+        0,
+        "سيادة القانون تعني خضوع الأفراد والسلطات للقانون."
+      ],
+      [
+        "صح أم خطأ: حقوق الإنسان مترابطة ويعزز بعضها بعضًا.",
+        [
+          "صح",
+          "خطأ"
+        ],
+        0,
+        "الحقوق مترابطة وغير قابلة للتجزئة في الإطار العام."
+      ]
+    ]
+  },
+  "accounting": {
+    "title": "مبادئ المحاسبة 1",
+    "items": [
+      [
+        "المعادلة المحاسبية الأساسية هي؟",
+        [
+          "الأصول = الالتزامات + حقوق الملكية",
+          "الأصول = الإيرادات − المصروفات",
+          "النقدية = الأرباح فقط",
+          "المصروفات = الأصول + المبيعات"
+        ],
+        0,
+        "المعادلة الأساسية: الأصول = الالتزامات + حقوق الملكية."
+      ],
+      [
+        "شراء أثاث نقدًا للمنشأة يؤدي عادةً إلى؟",
+        [
+          "زيادة أصل الأثاث ونقص النقدية",
+          "زيادة الالتزامات",
+          "زيادة الإيرادات",
+          "نقص حقوق الملكية مباشرةً"
+        ],
+        0,
+        "يتغير شكل الأصول: يزيد الأثاث وتنقص النقدية بالقيمة نفسها."
+      ],
+      [
+        "أي قائمة تعرض الأصول والالتزامات وحقوق الملكية؟",
+        [
+          "قائمة المركز المالي",
+          "قائمة الدخل فقط",
+          "قائمة التدفقات النقدية فقط",
+          "دفتر اليومية فقط"
+        ],
+        0,
+        "قائمة المركز المالي تعرض الأصول والالتزامات وحقوق الملكية."
+      ],
+      [
+        "عند زيادة أصل نقدية المنشأة، يكون الحساب مدينًا أم دائنًا؟",
+        [
+          "مدين",
+          "دائن",
+          "لا يتأثر",
+          "مصروف"
+        ],
+        0,
+        "الأصول تزيد في الجانب المدين."
+      ],
+      [
+        "صح أم خطأ: الإيرادات تزيد حقوق الملكية عادةً.",
+        [
+          "صح",
+          "خطأ"
+        ],
+        0,
+        "الإيرادات تزيد نتيجة النشاط وبالتالي تزيد حقوق الملكية."
+      ],
+      [
+        "ما وظيفة دفتر اليومية؟",
+        [
+          "تسجيل العمليات المالية زمنيًا",
+          "عرض الإعلانات",
+          "حساب عدد الموظفين فقط",
+          "إعداد خطة التسويق"
+        ],
+        0,
+        "تُسجل العمليات في دفتر اليومية حسب تاريخ حدوثها."
+      ],
+      [
+        "شراء بضاعة على الحساب يؤدي غالبًا إلى؟",
+        [
+          "زيادة المشتريات أو المخزون وزيادة الدائنين",
+          "نقص الأصول والالتزامات",
+          "زيادة رأس المال مباشرة",
+          "زيادة النقدية"
+        ],
+        0,
+        "الشراء الآجل ينشئ التزامًا للمورد."
+      ],
+      [
+        "أي حساب من الالتزامات؟",
+        [
+          "الدائنون",
+          "النقدية",
+          "الأثاث",
+          "رأس المال"
+        ],
+        0,
+        "الدائنون يمثلون مبالغ مستحقة على المنشأة."
+      ],
+      [
+        "صح أم خطأ: المصروفات تقلل صافي الربح.",
+        [
+          "صح",
+          "خطأ"
+        ],
+        0,
+        "المصروفات تُخصم من الإيرادات عند حساب صافي الربح."
+      ],
+      [
+        "ما المعادلة الصحيحة لصافي الربح بصورة مبسطة؟",
+        [
+          "الإيرادات − المصروفات",
+          "الأصول + الالتزامات",
+          "النقدية − رأس المال",
+          "المشتريات + الأصول"
+        ],
+        0,
+        "صافي الربح = الإيرادات ناقص المصروفات عند زيادة الإيرادات."
+      ]
+    ]
+  },
+  "english": {
+    "title": "اختبار اللغة الإنجليزية للمبتدئين",
+    "items": [
+      [
+        "Choose the correct sentence.",
+        [
+          "She are a student.",
+          "She is a student.",
+          "She am a student.",
+          "She be a student."
+        ],
+        1,
+        "نستخدم is مع الضمير She."
+      ],
+      [
+        "What is the plural of “book”?",
+        [
+          "bookes",
+          "books",
+          "bookies",
+          "book"
+        ],
+        1,
+        "غالبًا نضيف s لتكوين جمع book: books."
+      ],
+      [
+        "Choose the correct article: ___ apple.",
+        [
+          "A",
+          "An",
+          "Thee",
+          "No article ever"
+        ],
+        1,
+        "نستخدم An قبل صوت حرف متحرك في apple."
+      ],
+      [
+        "Choose the correct form: They ___ students.",
+        [
+          "is",
+          "am",
+          "are",
+          "be"
+        ],
+        2,
+        "نستخدم are مع They."
+      ],
+      [
+        "What is the opposite of “big”?",
+        [
+          "small",
+          "long",
+          "fast",
+          "old"
+        ],
+        0,
+        "Small عكس big."
+      ],
+      [
+        "Choose the correct past form: go →",
+        [
+          "goed",
+          "went",
+          "gone yesterday",
+          "goes"
+        ],
+        1,
+        "الماضي البسيط من go هو went."
+      ],
+      [
+        "صح أم خطأ: “I have a book” is grammatically correct.",
+        [
+          "صح",
+          "خطأ"
+        ],
+        0,
+        "الجملة صحيحة: I have a book."
+      ],
+      [
+        "Complete: We ___ English every day.",
+        [
+          "study",
+          "studies",
+          "studying",
+          "studied yesterday"
+        ],
+        0,
+        "مع We نستخدم الفعل study في المضارع البسيط."
+      ],
+      [
+        "What does “manager” mean?",
+        [
+          "مدير",
+          "طالب",
+          "عميل",
+          "مورد"
+        ],
+        0,
+        "Manager تعني مدير."
+      ],
+      [
+        "Choose the correct question: ___ you like coffee?",
+        [
+          "Do",
+          "Does",
+          "Is",
+          "Are"
+        ],
+        0,
+        "نستخدم Do مع you في السؤال بالمضارع البسيط."
+      ]
+    ]
+  },
+  "python": {
+    "title": "اختبار Python",
+    "items": [
+      [
+        "أي رمز يستخدم لإسناد قيمة إلى متغير في Python؟",
+        [
+          "==",
+          "=",
+          "!=",
+          "<="
+        ],
+        1,
+        "علامة = للإسناد، أما == فللمقارنة."
+      ],
+      [
+        "ما نوع القيمة True في Python؟",
+        [
+          "str",
+          "int",
+          "bool",
+          "list"
+        ],
+        2,
+        "True قيمة من النوع المنطقي bool."
+      ],
+      [
+        "ما ناتج len(\"cat\")؟",
+        [
+          "2",
+          "3",
+          "4",
+          "cat"
+        ],
+        1,
+        "الدالة len تحسب عدد الأحرف، وكلمة cat تتكون من 3 أحرف."
+      ],
+      [
+        "أي كلمة تبدأ شرطًا في Python؟",
+        [
+          "when",
+          "if",
+          "check",
+          "caseonly"
+        ],
+        1,
+        "تبدأ الجملة الشرطية الأساسية بالكلمة if."
+      ],
+      [
+        "أي تركيب يستخدم للتكرار على عناصر قائمة؟",
+        [
+          "for",
+          "def",
+          "return",
+          "import"
+        ],
+        0,
+        "حلقة for تمر على عناصر القائمة واحدًا تلو الآخر."
+      ],
+      [
+        "ما ناتج 2 ** 3 في Python؟",
+        [
+          "5",
+          "6",
+          "8",
+          "9"
+        ],
+        2,
+        "** تعني الأس؛ 2 أس 3 يساوي 8."
+      ],
+      [
+        "أي دالة تطبع نصًا على الشاشة؟",
+        [
+          "input()",
+          "print()",
+          "len()",
+          "type()"
+        ],
+        1,
+        "print() تعرض قيمة أو نصًا."
+      ],
+      [
+        "صح أم خطأ: تبدأ فهارس القائمة في Python عادةً من صفر.",
+        [
+          "صح",
+          "خطأ"
+        ],
+        0,
+        "أول عنصر في القائمة فهرسه 0."
+      ],
+      [
+        "ما ناتج len([4, 7, 9, 2])؟",
+        [
+          "3",
+          "4",
+          "5",
+          "9"
+        ],
+        1,
+        "القائمة تحتوي على أربعة عناصر."
+      ],
+      [
+        "أي كلمة تُستخدم لتعريف دالة؟",
+        [
+          "func",
+          "define",
+          "def",
+          "method"
+        ],
+        2,
+        "نستخدم def لتعريف الدوال."
+      ],
+      [
+        "ما ناتج 10 // 3؟",
+        [
+          "3",
+          "3.33",
+          "1",
+          "0"
+        ],
+        0,
+        "القسمة الصحيحة // تعطي 3."
+      ],
+      [
+        "صح أم خطأ: القاموس Dictionary يخزن أزواج مفتاح وقيمة.",
+        [
+          "صح",
+          "خطأ"
+        ],
+        0,
+        "هذا هو التركيب الأساسي للقاموس."
+      ]
+    ]
+  }
+};
+
+    // =========================================================================
+    // Helpers
+    // =========================================================================
+    function storageGet(key, fallback = null) {
+      try {
+        const val = localStorage.getItem(key);
+        return val === null ? fallback : val;
+      } catch (e) {
+        return fallback;
+      }
+    }
+
+    function storageSet(key, val) {
+      try {
+        localStorage.setItem(key, val);
+      } catch (e) {}
+    }
+
+    function getTodayKey() {
+      const d = new Date();
+      return `${d.getFullYear()}-${String(d.getMonth() + 1).padStart(2, '0')}-${String(d.getDate()).padStart(2, '0')}`;
+    }
+
+    function hasLatinStart(str) {
+      return /^[A-Za-z_"`']/.test((str || '').trim());
+    }
+
+    function showToast(message, type = 'info') {
+      const wrap = document.getElementById('toastWrap');
+      if (!wrap) return;
+      const el = document.createElement('div');
+      el.className = 'toast' + (type === 'success' ? ' success' : '');
+      el.textContent = message;
+      wrap.appendChild(el);
+      window.setTimeout(() => {
+        el.style.opacity = '0';
+        el.style.transform = 'translateY(8px)';
+        el.style.transition = 'all 0.22s ease';
+        window.setTimeout(() => el.remove(), 250);
+      }, 3000);
+    }
+
+    // =========================================================================
+    // Intro Screen (shown once per session; reopenable from footer)
+    // =========================================================================
+    let introTimer = null;
+
+    function closeIntro() {
+      if (introTimer) {
+        clearTimeout(introTimer);
+        introTimer = null;
+      }
+      const el = document.getElementById('introScreen');
+      if (el) el.classList.add('hide');
+      try { sessionStorage.setItem(TOTA_INTRO_SESSION_KEY, '1'); } catch (e) {}
+    }
+
+    function openIntro() {
+      const el = document.getElementById('introScreen');
+      if (!el) return;
+      el.classList.remove('hide');
+      if (introTimer) {
+        clearTimeout(introTimer);
+        introTimer = null;
+      }
+    }
+
+    // =========================================================================
+    // Exam Schedule & Dynamic Countdown
+    // =========================================================================
+    function parseDMY(dateStr) {
+      const [d, m, y] = dateStr.split('/').map(Number);
+      return new Date(y, m - 1, d);
+    }
+
+    function getDaysUntil(dateStr) {
+      const now = new Date();
+      const today = new Date(now.getFullYear(), now.getMonth(), now.getDate());
+      const target = parseDMY(dateStr);
+      return Math.round((target - today) / 86400000);
+    }
+
+    function formatArabicDays(days) {
+      if (days === 0) return 'اليوم! بالتوفيق 💜';
+      if (days === 1) return 'بكرة';
+      if (days === 2) return 'بعد يومين';
+      if (days >= 3 && days <= 10) return `بعد ${days} أيام`;
+      return `بعد ${days} يوم`;
+    }
+
+    function renderExamSchedule() {
+      const list = document.getElementById('examList');
+      const nextPill = document.getElementById('nextExamPill');
+      if (!list) return;
+
+      const enriched = EXAM_SCHEDULE.map(exam => ({
+        ...exam,
+        days: getDaysUntil(exam.date)
+      }));
+
+      const soonestUpcoming = enriched
+        .filter(e => e.days >= 0)
+        .sort((a, b) => a.days - b.days)[0] || null;
+
+      if (nextPill) {
+        if (soonestUpcoming) {
+          nextPill.textContent = `⏳ أقرب امتحان: ${soonestUpcoming.ar} · ${formatArabicDays(soonestUpcoming.days)}`;
+        } else {
+          nextPill.textContent = '🎉 انتهت مواعيد هذا الجدول!';
+        }
+      }
+
+      list.innerHTML = '';
+      enriched.forEach(exam => {
+        const isSoonest = soonestUpcoming && exam.key === soonestUpcoming.key;
+        const row = document.createElement('div');
+        row.className = 'exam-row' + (isSoonest ? ' soonest' : '') + (exam.days < 0 ? ' passed' : '');
+
+        const left = document.createElement('div');
+        left.className = 'exam-name';
+        const emojiSpan = document.createElement('span');
+        emojiSpan.textContent = exam.emoji;
+        const textWrap = document.createElement('div');
+        const b = document.createElement('b');
+        b.className = 'ltr';
+        b.textContent = exam.name;
+        const small = document.createElement('small');
+        small.textContent = exam.ar;
+        textWrap.append(b, small);
+        left.append(emojiSpan, textWrap);
+
+        const right = document.createElement('div');
+        right.className = 'exam-right';
+
+        const badge = document.createElement('span');
+        badge.className = 'countdown-badge';
+        if (exam.days < 0) {
+          badge.classList.add('done');
+          badge.textContent = 'تم';
+        } else if (exam.days === 0) {
+          badge.classList.add('today');
+          badge.textContent = 'اليوم!';
+        } else {
+          if (isSoonest || exam.days <= 5) badge.classList.add('urgent');
+          badge.textContent = (isSoonest ? 'الأقرب · ' : '') + formatArabicDays(exam.days);
+        }
+
+        const dateSpan = document.createElement('span');
+        dateSpan.className = 'exam-date ltr';
+        dateSpan.textContent = exam.date;
+
+        const btn = document.createElement('button');
+        btn.className = 'secondary';
+        btn.type = 'button';
+        btn.textContent = 'اختبار';
+        btn.onclick = () => openQuiz(exam.key);
+
+        right.append(badge, dateSpan, btn);
+        row.append(left, right);
+        list.appendChild(row);
+      });
+    }
+
+    // =========================================================================
+    // Daily Tasks (Bug fixed: scoped to #tasks, plus add/delete & persistence)
+    // =========================================================================
+    let tasksData = [];
+
+    function loadTasks() {
+      const savedV2 = storageGet(TOTA_TASKS_KEY);
+      if (savedV2) {
+        try {
+          const parsed = JSON.parse(savedV2);
+          if (Array.isArray(parsed)) {
+            tasksData = parsed.map(item => ({
+              text: String(item.text || '').trim(),
+              done: !!item.done
+            })).filter(item => item.text);
+            return;
+          }
+        } catch (e) {}
+      }
+      // Migrate legacy boolean array if present
+      let legacy = [];
+      try { legacy = JSON.parse(storageGet(TOTA_LEGACY_TASKS_KEY, '[]')); } catch (e) {}
+      tasksData = DEFAULT_TASKS.map((text, idx) => ({ text, done: !!legacy[idx] }));
+    }
+
+    function saveTasks() {
+      storageSet(TOTA_TASKS_KEY, JSON.stringify(tasksData));
+    }
+
+    function updateTaskProgress() {
+      const total = tasksData.length;
+      const done = tasksData.filter(t => t.done).length;
+      const pct = total ? Math.round((done / total) * 100) : 0;
+
+      document.getElementById('doneCount').textContent = done;
+      document.getElementById('doneNote').textContent = total ? `من إجمالي ${total} مهام اليوم` : 'أضيفي مهمة للبدء';
+      document.getElementById('percent').textContent = pct + '%';
+      document.getElementById('percentNote').textContent =
+        total && done === total ? 'عاش يا بطلة! يوم ممتاز 🎉' : 'كل إنجاز يستحق التقدير';
+      document.getElementById('progressBar').style.width = pct + '%';
+      document.getElementById('progressText').textContent =
+        !total ? 'أضيفي أول مهمة ليومك ✨' :
+        done === total ? 'عاش يا توتة! خلصتي مهام اليوم 🎉' :
+        `أنجزتي ${done} من ${total} مهام`;
+    }
+
+    function renderTasks() {
+      const container = document.getElementById('tasks');
+      if (!container) return;
+      container.innerHTML = '';
+
+      if (!tasksData.length) {
+        const empty = document.createElement('div');
+        empty.className = 'quiz-small';
+        empty.style.padding = '12px 4px';
+        empty.textContent = 'مفيش مهام دلوقتي. اكتبي مهمة جديدة فوق علشان تبدئي!';
+        container.appendChild(empty);
+        updateTaskProgress();
+        return;
+      }
+
+      tasksData.forEach((task, idx) => {
+        const row = document.createElement('div');
+        row.className = 'task' + (task.done ? ' done' : '');
+
+        const label = document.createElement('label');
+        label.className = 'task-label';
+
+        const checkbox = document.createElement('input');
+        checkbox.type = 'checkbox';
+        checkbox.checked = task.done;
+        checkbox.onchange = () => {
+          tasksData[idx].done = checkbox.checked;
+          row.classList.toggle('done', checkbox.checked);
+          saveTasks();
+          updateTaskProgress();
+        };
+
+        const span = document.createElement('span');
+        span.className = 'task-text';
+        span.textContent = task.text;
+
+        label.append(checkbox, span);
+
+        const delBtn = document.createElement('button');
+        delBtn.className = 'task-del';
+        delBtn.type = 'button';
+        delBtn.title = 'حذف المهمة';
+        delBtn.setAttribute('aria-label', 'حذف المهمة: ' + task.text);
+        delBtn.textContent = '✕';
+        delBtn.onclick = () => {
+          tasksData.splice(idx, 1);
+          saveTasks();
+          renderTasks();
+        };
+
+        row.append(label, delBtn);
+        container.appendChild(row);
+      });
+
+      updateTaskProgress();
+    }
+
+    function addTask() {
+      const input = document.getElementById('newTaskInput');
+      if (!input) return;
+      const text = input.value.trim();
+      if (!text) return;
+      tasksData.push({ text, done: false });
+      input.value = '';
+      saveTasks();
+      renderTasks();
+      showToast('تمت إضافة المهمة ✓', 'success');
+    }
+
+    function resetTaskChecks() {
+      if (!tasksData.length) return;
+      tasksData = tasksData.map(t => ({ ...t, done: false }));
+      saveTasks();
+      renderTasks();
+      showToast('تم إلغاء تحديد المهام ليوم جديد 🌱');
+    }
+
+    // =========================================================================
+    // Study Chat & Python Topic Explanations
+    // =========================================================================
+    let selectedStudyFile = null;
+    let previewObjectUrl = null;
+
+    function addBubble(text, who, options = {}) {
+      const chatbox = document.getElementById('chatbox');
+      const d = document.createElement('div');
+      d.className = 'bubble ' + who;
+      d.textContent = text;
+
+      if (options.code) {
+        const codeEl = document.createElement('code');
+        codeEl.className = 'bubble-code';
+        codeEl.textContent = options.code;
+        d.appendChild(codeEl);
+      }
+
+      if (options.footerText) {
+        const ft = document.createElement('div');
+        ft.style.marginTop = '8px';
+        ft.textContent = options.footerText;
+        d.appendChild(ft);
+      }
+
+      if (Array.isArray(options.actions) && options.actions.length) {
+        const bar = document.createElement('div');
+        bar.className = 'bubble-choices';
+        options.actions.forEach(act => {
+          const btn = document.createElement('button');
+          btn.className = 'bubble-choice-btn';
+          btn.type = 'button';
+          btn.textContent = act.label;
+          btn.onclick = () => {
+            addBubble(act.label, 'user');
+            if (act.action) act.action();
+            else if (act.reply) addBubble(act.reply, 'bot');
+          };
+          bar.appendChild(btn);
+        });
+        d.appendChild(bar);
+      }
+
+      chatbox.appendChild(d);
+      chatbox.scrollTop = chatbox.scrollHeight;
+      return d;
+    }
+
+    function clearChat() {
+      const chatbox = document.getElementById('chatbox');
+      chatbox.innerHTML = '';
+      chatHistory = [];
+      addBubble('أهلًا يا توتة! 💜 تم مسح المحادثة. اسأليني أي سؤال دراسي أو اضغطي «ابدئي المساعدة».', 'bot');
+    }
+
+    function explainTopic(key) {
+      const item = topicHelp[key];
+      if (!item) return;
+      addBubble('اشرح لي: ' + item[0], 'user');
+      addBubble(
+        `📘 ${item[0]}\n\n${item[1]}\n\n${item[2]}`,
+        'bot',
+        {
+          code: pythonSnippets[key] || '',
+          footerText: 'لو تحبي تتأكدي إن الفكرة وصلت، جربي اختبار Python!',
+          actions: [{ label: '🧪 افتحي اختبار Python', action: () => openQuiz('python') }]
+        }
+      );
+      if (window.innerWidth <= 980) {
+        document.getElementById('chatSection').scrollIntoView({ behavior: 'smooth', block: 'start' });
+      }
+    }
+
+    function startStudyGuide() {
+      addBubble('نبدأ سوا؟ اختاري إيه اللي محتاجة مساعدة فيه دلوقتي:', 'bot', {
+        actions: [
+          { label: '📚 مواد إدارة الأعمال', reply: 'تمام! اختاري المادة من قسم مساحة المواد، أو اكتبي اسم الدرس. أقدر أشرح المفاهيم الأساسية وأديكي أسئلة تدريبية.' },
+          { label: '💻 كورس البرمجة Python', reply: 'كورس Python متقسم لموضوعات من الصفر. اضغطي على أي عنوان في قائمة كورس البرمجة تحت علشان يظهرلك شرح مبسط ومثال بالكود.' },
+          { label: '🇬🇧 اللغة الإنجليزية للمبتدئين', action: () => openQuiz('english') },
+          { label: '🗓️ تنظيم المذاكرة والامتحانات', reply: 'قدامك جدول الامتحانات بالعدّاد التنازلي وخطة مذاكرة يومية قابلة للتعديل ومؤقت تركيز 25 دقيقة. ابدئي بالمادة الأقرب وقسّميها لأجزاء صغيرة.' }
+        ]
+      });
+    }
+
+    const TOPIC_KEYWORDS = {
+      variables: ['متغير', 'variable', 'data type', 'int', 'float', 'bool'],
+      strings: ['string', 'نص', 'نصوص', 'حروف'],
+      lists: ['list', 'tuple', 'قائمة', 'قوائم'],
+      sets: ['set', 'dictionary', 'قاموس', 'مجموع'],
+      operators: ['operator', 'معامل', 'تحويل نوع', '=='],
+      if: ['if', 'شرط', 'input', 'ادخال', 'إدخال'],
+      loops: ['loop', 'for', 'while', 'تكرار'],
+      functions: ['function', 'دالة', 'دوال'],
+      advanced: ['advanced function', 'دوال متقدمة'],
+      numpy: ['numpy', 'نامباي'],
+      pandas: ['pandas', 'باندا', 'تحليل البيانات'],
+      ml: ['machine learning', 'تعلم آلي', 'k-means', 'رسم بياني', 'تصور']
+    };
+
+    function offlineAnswer(raw) {
+      const x = raw.toLowerCase();
+      if (/مين صنعك|مين عملك|مين المطور|من صنعك|من طورك|مين اللي صنعك/.test(x)) {
+        return { text: 'اتعملت واتجهزت مخصوص لتوتة بواسطة eslamshola 💜' };
+      }
+      if (/ابدأ|ابدئي|مش عارف|مش عارفة|ساعدني|ساعدينى|محتارة|منين/.test(x)) {
+        return null;
+      }
+
+      for (const [k, a] of Object.entries(topicHelp)) {
+        if (TOPIC_KEYWORDS[k] && TOPIC_KEYWORDS[k].some(z => x.includes(z))) {
+          return {
+            text: `📘 ${a[0]}\n\n${a[1]}\n\n${a[2]}`,
+            code: pythonSnippets[k] || '',
+            quizKey: 'python',
+            quizLabel: '🧪 اختبريني في Python'
+          };
+        }
+      }
+
+      const rules = [
+        [/تخطيط|وظائف الادارة|وظائف الإدارة|مبادئ الادارة|مبادئ الإدارة/, 'الإدارة عملية تنسيق الموارد والأشخاص لتحقيق أهداف محددة. من وظائفها الأساسية: التخطيط، التنظيم، التوجيه، والرقابة.', 'management', 'اختبريني في مبادئ الإدارة'],
+        [/تسويق|marketing|4ps/, 'التسويق هو فهم احتياجات العملاء وتقديم قيمة لهم. عناصر المزيج التسويقي 4Ps هي: المنتج، السعر، المكان، والترويج.', 'marketing', 'اختبريني في التسويق'],
+        [/اقتصاد|طلب|عرض|تكلفة الفرصة/, 'الاقتصاد الجزئي يدرس قرارات الأفراد والمنشآت والأسواق. قانون الطلب يوضح علاقة عكسية بين السعر والكمية المطلوبة مع ثبات العوامل الأخرى.', 'micro', 'اختبريني في الاقتصاد الجزئي'],
+        [/محاسب|محاسبة|اصول|أصول|التزامات|قيد/, 'المحاسبة تسجل وتلخص العمليات المالية.\nالمعادلة الأساسية: الأصول = الالتزامات + حقوق الملكية.', 'accounting', 'اختبريني في المحاسبة'],
+        [/اساليب كمية|الأساليب الكمية|متوسط|نسبة مئوية|احصاء|إحصاء/, 'الأساليب الكمية تستخدم الرياضيات والإحصاء لمساعدة الإدارة في اتخاذ القرار، مثل المتوسطات والنسب والجداول والاحتمالات.', 'quant', 'اختبريني في الأساليب الكمية'],
+        [/حقوق انسان|حقوق الإنسان|المساواة/, 'حقوق الإنسان حقوق أساسية لكل إنسان، ومن مبادئها الكرامة والمساواة وعدم التمييز.', 'rights', 'اختبريني في حقوق الإنسان'],
+        [/english|انجليزي|إنجليزي|انجلش/, 'تقدري تبدئي باختبار الإنجليزي للمبتدئين عشان تقيسي مستواكي في الكلمات والقواعد الأساسية.', 'english', 'اختبريني في الإنجليزي'],
+        [/python|بايثون|برمجة|كود|كورس/, 'كورس البرمجة عندك بيبدأ بأساسيات Python ثم الشروط والتكرار والدوال، وبعدها NumPy وPandas والتصور البياني ومقدمة في التعلم الآلي. اختاري أي موضوع من أزرار الكورس لشرحه.', 'python', 'اختبريني في Python']
+      ];
+
+      for (const [re, text, quizKey, quizLabel] of rules) {
+        if (re.test(x)) return { text, quizKey, quizLabel };
+      }
+
+      return {
+        text: 'أقدر أساعدك في مبادئ الإدارة، الأساليب الكمية، الاقتصاد الجزئي، التسويق، حقوق الإنسان، المحاسبة، Python والإنجليزي المبتدئ. اكتبي اسم المادة أو المصطلح اللي واقف معاكي!'
+      };
+    }
+
+    // AI Backend State & Multi-turn Conversation History
+    let aiConfigured = false;
+    let aiBusy = false;
+    let chatHistory = [];
+
+    function updateAiBadge(state, label) {
+      const badge = document.getElementById('aiStatusBadge');
+      const banner = document.getElementById('connectionBanner');
+      if (badge) {
+        badge.className = 'ai-badge ' + state;
+        badge.textContent = label;
+      }
+      if (banner && state === 'online') {
+        banner.textContent = 'Tota AI · متصل بالذكاء الاصطناعي 💜 اختبارات، جدول امتحانات ومذاكرة ذكية';
+      }
+    }
+
+    async function checkAIStatus() {
+      if (!STUDY_API_URL || window.location.protocol === 'file:') {
+        aiConfigured = false;
+        updateAiBadge('offline', 'الوضع المحلي');
+        return;
+      }
+      try {
+        const res = await fetch(STUDY_API_URL, { method: 'GET' });
+        if (!res.ok) throw new Error('status');
+        const data = await res.json().catch(() => ({}));
+        if (data && data.configured) {
+          aiConfigured = true;
+          updateAiBadge('online', 'متصل بالذكاء الاصطناعي 🤖');
+        } else {
+          aiConfigured = false;
+          updateAiBadge('offline', 'جاهز للربط · وضع محلي');
+        }
+      } catch (e) {
+        aiConfigured = false;
+        updateAiBadge('offline', 'الوضع المحلي');
+      }
+    }
+
+    function pushChatHistory(role, text) {
+      const clean = String(text || '').trim();
+      if (!clean) return;
+      chatHistory.push({ role, text: clean });
+      if (chatHistory.length > 12) chatHistory = chatHistory.slice(-12);
+    }
+
+    async function callStudyAPI(payload) {
+      const res = await fetch(STUDY_API_URL, {
+        method: 'POST',
+        headers: { 'Content-Type': 'application/json' },
+        body: JSON.stringify(payload)
+      });
+      const data = await res.json().catch(() => ({}));
+      if (!res.ok) {
+        const err = new Error(data.error || 'تعذر الاتصال بالخادم.');
+        err.status = res.status;
+        throw err;
+      }
+      return data.answer || 'لم يصل رد واضح.';
+    }
+
+    function setChatBusy(busy) {
+      aiBusy = busy;
+      const sendBtn = document.getElementById('sendBtn');
+      const sendFileBtn = document.getElementById('sendFileBtn');
+      if (sendBtn) sendBtn.disabled = busy;
+      if (sendFileBtn) sendFileBtn.disabled = busy || !selectedStudyFile;
+    }
+
+    async function sendChat() {
+      if (aiBusy) return;
+      const input = document.getElementById('chatInput');
+      const v = input.value.trim();
+      if (!v) return;
+      addBubble(v, 'user');
+      input.value = '';
+
+      if (aiConfigured) {
+        setChatBusy(true);
+        const pending = addBubble('بفكر في إجابتك يا توتة... ✨', 'bot');
+        pending.classList.add('thinking');
+        try {
+          const ans = await callStudyAPI({
+            question: v,
+            history: chatHistory.slice(-10)
+          });
+          pending.classList.remove('thinking');
+          pending.textContent = ans;
+          pushChatHistory('user', v);
+          pushChatHistory('model', ans);
+        } catch (err) {
+          pending.classList.remove('thinking');
+          if (err.status === 503) {
+            aiConfigured = false;
+            updateAiBadge('offline', 'الوضع المحلي');
+            const fallback = offlineAnswer(v);
+            pending.textContent = (fallback ? fallback.text : 'المساعد شغال بالوضع المحلي حاليًا.');
+          } else {
+            pending.textContent = err.message || 'حصلت مشكلة مؤقتة في الاتصال، جربي تاني بعد لحظة 💜';
+          }
+        } finally {
+          setChatBusy(false);
+        }
+        return;
+      }
+
+      // Automatic offline fallback when opened locally or before API key is configured
+      const result = offlineAnswer(v);
+      if (result) {
+        const actions = result.quizKey
+          ? [{ label: '🧪 ' + result.quizLabel, action: () => openQuiz(result.quizKey) }]
+          : [];
+        addBubble(result.text, 'bot', { code: result.code || '', actions });
+        return;
+      }
+
+      startStudyGuide();
+    }
+
+    // =========================================================================
+    // File Preview (chat) & Study Files List
+    // =========================================================================
+    function formatFileSize(bytes) {
+      if (bytes < 1024) return bytes + ' B';
+      if (bytes < 1048576) return Math.round(bytes / 1024) + ' KB';
+      return (bytes / 1048576).toFixed(1) + ' MB';
+    }
+
+    function previewStudyFile() {
+      const fileInput = document.getElementById('studyFile');
+      const preview = document.getElementById('filePreview');
+      const sendBtn = document.getElementById('sendFileBtn');
+      const f = fileInput.files[0] || null;
+      selectedStudyFile = f;
+      sendBtn.disabled = !f;
+
+      if (previewObjectUrl) {
+        URL.revokeObjectURL(previewObjectUrl);
+        previewObjectUrl = null;
+      }
+
+      if (!f) {
+        preview.textContent = 'اختاري ملفًا للمعاينة قبل ربط خدمة الذكاء الاصطناعي.';
+        return;
+      }
+
+      preview.textContent = `تم اختيار: ${f.name} (${formatFileSize(f.size)})`;
+      if (f.type.startsWith('image/')) {
+        previewObjectUrl = URL.createObjectURL(f);
+        const img = document.createElement('img');
+        img.alt = 'معاينة صورة السؤال';
+        img.style.cssText = 'max-width:100%;max-height:170px;display:block;margin:10px auto 0;border-radius:12px;border:1px solid #e4ddf5';
+        img.src = previewObjectUrl;
+        preview.appendChild(img);
+      }
+    }
+
+    function fileToBase64(file) {
+      return new Promise((resolve, reject) => {
+        const reader = new FileReader();
+        reader.onload = () => {
+          const result = String(reader.result || '');
+          const comma = result.indexOf(',');
+          resolve(comma >= 0 ? result.slice(comma + 1) : result);
+        };
+        reader.onerror = () => reject(new Error('تعذر قراءة الملف.'));
+        reader.readAsDataURL(file);
+      });
+    }
+
+    async function sendStudyFile() {
+      if (!selectedStudyFile || aiBusy) return;
+      const f = selectedStudyFile;
+      if (f.size > 4 * 1024 * 1024) {
+        showToast('حجم الملف أكبر من 4 ميجابايت — اختاري ملف أصغر شوية.');
+        return;
+      }
+
+      const input = document.getElementById('chatInput');
+      const userQuestion = input.value.trim();
+      if (userQuestion) input.value = '';
+
+      addBubble('📎 ' + f.name + (userQuestion ? '\n' + userQuestion : ''), 'user');
+
+      if (!aiConfigured) {
+        addBubble('تمت معاينة الملف، لكن تحليل الصور وملفات PDF يحتاج تشغيل الموقع على الاستضافة مع إضافة مفتاح GEMINI_API_KEY في إعدادات الخادم. بعدها هيشرحلك ويحلك أي سؤال من الصورة تلقائيًا! 💜', 'bot');
+        return;
+      }
+
+      setChatBusy(true);
+      const pending = addBubble('بقرا الملف وبحلّهولك يا توتة... 🔎✨', 'bot');
+      pending.classList.add('thinking');
+      try {
+        const base64 = await fileToBase64(f);
+        const promptText = userQuestion || 'اقرئي الملف المرفق واشرحي أو حلي الأسئلة الموجودة فيه بخطوات واضحة ومبسطة لتوتة.';
+        const ans = await callStudyAPI({
+          question: promptText,
+          history: chatHistory.slice(-6),
+          file: {
+            mimeType: f.type || 'application/octet-stream',
+            base64
+          }
+        });
+        pending.classList.remove('thinking');
+        pending.textContent = ans;
+        pushChatHistory('user', `[ملف مرفق: ${f.name}] ${promptText}`);
+        pushChatHistory('model', ans);
+      } catch (err) {
+        pending.classList.remove('thinking');
+        pending.textContent = err.message || 'حصلت مشكلة أثناء تحليل الملف، جربي تاني.';
+      } finally {
+        setChatBusy(false);
+      }
+    }
+
+    let uploadedFiles = [];
+
+    function showFiles() {
+      const input = document.getElementById('fileInput');
+      const newFiles = [...input.files];
+      if (newFiles.length) {
+        newFiles.forEach(f => {
+          uploadedFiles.push({ name: f.name, size: f.size, type: f.type });
+        });
+        input.value = '';
+      }
+      renderFileList();
+    }
+
+    function renderFileList() {
+      const list = document.getElementById('fileList');
+      list.innerHTML = '';
+      if (!uploadedFiles.length) {
+        const empty = document.createElement('div');
+        empty.className = 'quiz-small';
+        empty.style.cssText = 'text-align:center;margin-top:8px';
+        empty.textContent = 'لم يتم اختيار ملفات بعد.';
+        list.appendChild(empty);
+        return;
+      }
+
+      uploadedFiles.forEach((f, idx) => {
+        const chip = document.createElement('div');
+        chip.className = 'file-chip';
+
+        const info = document.createElement('div');
+        info.className = 'file-chip-info';
+        const icon = f.type.startsWith('image/') ? '🖼️' : f.name.toLowerCase().endsWith('.pdf') ? '📕' : '📄';
+        const iconEl = document.createElement('span');
+        iconEl.textContent = icon;
+        const nameEl = document.createElement('span');
+        nameEl.className = 'file-chip-name';
+        nameEl.title = f.name;
+        nameEl.textContent = f.name;
+        const sizeEl = document.createElement('span');
+        sizeEl.className = 'file-chip-size ltr';
+        sizeEl.textContent = formatFileSize(f.size);
+        info.append(iconEl, nameEl, sizeEl);
+
+        const del = document.createElement('button');
+        del.className = 'task-del';
+        del.type = 'button';
+        del.title = 'إزالة من القائمة';
+        del.textContent = '✕';
+        del.onclick = () => {
+          uploadedFiles.splice(idx, 1);
+          renderFileList();
+        };
+
+        chip.append(info, del);
+        list.appendChild(chip);
+      });
+    }
+
+    // =========================================================================
+    // Pomodoro Focus Timer (with modes, pause, chime & daily session counter)
+    // =========================================================================
+    const TIMER_MODES = {
+      focus: { seconds: 1500, label: 'تركيز عميق' },
+      short: { seconds: 300, label: 'استراحة قصيرة' },
+      long: { seconds: 900, label: 'راحة طويلة' }
+    };
+
+    let currentMode = 'focus';
+    let remainingSeconds = TIMER_MODES.focus.seconds;
+    let timerInterval = null;
+
+    function loadSessionCount() {
+      try {
+        const raw = JSON.parse(storageGet(TOTA_SESSIONS_KEY, '{}'));
+        return Number(raw[getTodayKey()] || 0);
+      } catch (e) {
+        return 0;
+      }
+    }
+
+    function incrementSessionCount() {
+      let map = {};
+      try { map = JSON.parse(storageGet(TOTA_SESSIONS_KEY, '{}')); } catch (e) {}
+      const today = getTodayKey();
+      map[today] = Number(map[today] || 0) + 1;
+      storageSet(TOTA_SESSIONS_KEY, JSON.stringify(map));
+      document.getElementById('sessionCount').textContent = map[today];
+    }
+
+    function playGentleChime() {
+      if (!document.getElementById('soundToggle')?.checked) return;
+      try {
+        const AudioCtx = window.AudioContext || window.webkitAudioContext;
+        if (!AudioCtx) return;
+        const ctx = new AudioCtx();
+        const notes = [523.25, 659.25, 783.99];
+        notes.forEach((freq, i) => {
+          const osc = ctx.createOscillator();
+          const gain = ctx.createGain();
+          osc.type = 'sine';
+          osc.frequency.value = freq;
+          gain.gain.setValueAtTime(0.001, ctx.currentTime + i * 0.16);
+          gain.gain.exponentialRampToValueAtTime(0.11, ctx.currentTime + i * 0.16 + 0.03);
+          gain.gain.exponentialRampToValueAtTime(0.001, ctx.currentTime + i * 0.16 + 0.55);
+          osc.connect(gain);
+          gain.connect(ctx.destination);
+          osc.start(ctx.currentTime + i * 0.16);
+          osc.stop(ctx.currentTime + i * 0.16 + 0.6);
+        });
+      } catch (e) {}
+    }
+
+    function drawTimer() {
+      const min = String(Math.floor(remainingSeconds / 60)).padStart(2, '0');
+      const sec = String(remainingSeconds % 60).padStart(2, '0');
+      const formatted = `${min}:${sec}`;
+      document.getElementById('timer').textContent = formatted;
+      const total = TIMER_MODES[currentMode].seconds;
+      const pct = Math.round(((total - remainingSeconds) / total) * 100);
+      document.getElementById('timerBar').style.width = pct + '%';
+      document.title = timerInterval ? `${formatted} · Tota AI` : BASE_TITLE;
+    }
+
+    function setTimerMode(mode) {
+      if (!TIMER_MODES[mode]) return;
+      stopTimerLoop();
+      currentMode = mode;
+      remainingSeconds = TIMER_MODES[mode].seconds;
+      document.getElementById('timerModeLabel').textContent = TIMER_MODES[mode].label;
+      document.querySelectorAll('.mode-pill').forEach(btn => {
+        btn.classList.toggle('active', btn.dataset.mode === mode);
+      });
+      document.getElementById('timerStartBtn').textContent = 'ابدئي';
+      document.getElementById('timerStatus').textContent =
+        mode === 'focus' ? 'جاهزة تبدئي جلسة تركيز؟ 🌷' : 'خدي نفس وارتاحي شوية ☕';
+      drawTimer();
+    }
+
+    function stopTimerLoop() {
+      if (timerInterval) {
+        clearInterval(timerInterval);
+        timerInterval = null;
+      }
+    }
+
+    function toggleTimer() {
+      const btn = document.getElementById('timerStartBtn');
+      const status = document.getElementById('timerStatus');
+      if (timerInterval) {
+        stopTimerLoop();
+        btn.textContent = 'كمّلي';
+        status.textContent = 'تم الإيقاف مؤقتًا';
+        drawTimer();
+        return;
+      }
+      if (remainingSeconds <= 0) {
+        remainingSeconds = TIMER_MODES[currentMode].seconds;
+      }
+      btn.textContent = 'إيقاف مؤقت';
+      status.textContent = currentMode === 'focus' ? 'بالتوفيق يا توتة، كمّلي تركيز 💜' : 'استراحة لطيفة قبل ما ترجعي 🌸';
+      timerInterval = window.setInterval(() => {
+        if (remainingSeconds > 0) {
+          remainingSeconds--;
+          drawTimer();
+        } else {
+          stopTimerLoop();
+          btn.textContent = 'ابدئي';
+          playGentleChime();
+          if (currentMode === 'focus') {
+            incrementSessionCount();
+            status.textContent = 'عاش يا توتة! خلصتي جلسة تركيز 🎉';
+            showToast('أحسنتِ يا توتة! خلصتي جلسة تركيز — وقت الاستراحة 🌷', 'success');
+          } else {
+            status.textContent = 'انتهت الاستراحة — جاهزة تكملي؟';
+            showToast('انتهت الاستراحة! يلا نرجع نكمل بحماس 💜');
+          }
+          drawTimer();
+        }
+      }, 1000);
+      drawTimer();
+    }
+
+    function resetTimer() {
+      stopTimerLoop();
+      remainingSeconds = TIMER_MODES[currentMode].seconds;
+      document.getElementById('timerStartBtn').textContent = 'ابدئي';
+      document.getElementById('timerStatus').textContent = 'تمت إعادة المؤقت.';
+      drawTimer();
+    }
+
+    // =========================================================================
+    // Quick Review Card (rotates through all 82 questions)
+    // =========================================================================
+    let quickPool = [];
+    let quickIdx = 0;
+    let quickAnswered = false;
+
+    function buildQuickPool() {
+      quickPool = [];
+      for (const [key, subj] of Object.entries(quizBank)) {
+        subj.items.forEach(item => {
+          quickPool.push({ key, title: subj.title, item });
+        });
+      }
+      quickPool.sort(() => Math.random() - 0.5);
+    }
+
+    function renderQuickQuestion() {
+      if (!quickPool.length) buildQuickPool();
+      const entry = quickPool[quickIdx % quickPool.length];
+      const [qText, opts, correctIdx, explanation] = entry.item;
+      const isEng = entry.key === 'english' && hasLatinStart(qText);
+      quickAnswered = false;
+
+      document.getElementById('quickSubject').textContent = entry.title;
+      const qEl = document.getElementById('question');
+      qEl.textContent = qText;
+      qEl.className = 'quick-question-text' + (isEng ? ' ltr' : '');
+
+      const ansWrap = document.getElementById('answers');
+      ansWrap.innerHTML = '';
+      const fb = document.getElementById('quizFeedback');
+      fb.className = 'quick-feedback';
+      fb.textContent = 'اختاري إجابة وشوفي التفسير.';
+
+      opts.forEach((optText, i) => {
+        const btn = document.createElement('button');
+        btn.type = 'button';
+        btn.className = 'quiz-answer' + (hasLatinStart(optText) && entry.key === 'english' ? ' ltr' : '');
+        btn.textContent = optText;
+        btn.onclick = () => {
+          if (quickAnswered) return;
+          quickAnswered = true;
+          const allBtns = ansWrap.querySelectorAll('.quiz-answer');
+          allBtns.forEach((b, bi) => {
+            b.disabled = true;
+            if (bi === correctIdx) b.classList.add('correct');
+          });
+          if (i === correctIdx) {
+            fb.className = 'quick-feedback ok';
+            fb.textContent = 'إجابة صحيحة! 🌟 ' + explanation;
+          } else {
+            btn.classList.add('wrong');
+            fb.className = 'quick-feedback err';
+            fb.textContent = 'مش دي الإجابة — ' + explanation;
+          }
+        };
+        ansWrap.appendChild(btn);
+      });
+    }
+
+    function nextQuickQuestion() {
+      quickIdx++;
+      if (quickIdx >= quickPool.length) {
+        quickPool.sort(() => Math.random() - 0.5);
+        quickIdx = 0;
+      }
+      renderQuickQuestion();
+    }
+
+    // =========================================================================
+    // Interactive Quiz Modal (with green/red feedback + mistake review)
+    // =========================================================================
+    let activeQuiz = null;
+    let activeQuizKey = null;
+    let quizIndex = 0;
+    let quizScore = 0;
+    let quizLocked = false;
+    let quizMistakes = [];
+
+    function openQuiz(key) {
+      const base = quizBank[key];
+      if (!base) return;
+      activeQuizKey = key;
+      activeQuiz = { ...base, items: [...base.items].sort(() => Math.random() - 0.5) };
+      quizIndex = 0;
+      quizScore = 0;
+      quizLocked = false;
+      quizMistakes = [];
+
+      document.getElementById('quizTitle').textContent = activeQuiz.title + ' · اختبار سريع';
+      document.getElementById('quizResult').innerHTML = '';
+      document.getElementById('quizResult').className = '';
+      document.getElementById('quizModal').classList.add('open');
+      document.body.style.overflow = 'hidden';
+      renderQuizQuestion();
+    }
+
+    function closeQuiz() {
+      document.getElementById('quizModal').classList.remove('open');
+      document.body.style.overflow = '';
+    }
+
+    function renderQuizQuestion() {
+      const q = activeQuiz.items[quizIndex];
+      const [qText, opts, correctIdx, explanation] = q;
+      const isEng = activeQuizKey === 'english' && hasLatinStart(qText);
+      const letters = ['أ', 'ب', 'ج', 'د'];
+
+      document.getElementById('quizProgress').textContent = `السؤال ${quizIndex + 1} من ${activeQuiz.items.length}`;
+      document.getElementById('quizBar').style.width = `${(quizIndex / activeQuiz.items.length) * 100}%`;
+
+      const body = document.getElementById('quizBody');
+      body.innerHTML = '';
+
+      const h = document.createElement('div');
+      h.className = 'quiz-q-title' + (isEng ? ' ltr' : '');
+      h.textContent = qText;
+      body.appendChild(h);
+
+      opts.forEach((label, i) => {
+        const b = document.createElement('button');
+        b.type = 'button';
+        const optIsEng = activeQuizKey === 'english' && hasLatinStart(label);
+        b.className = 'quiz-option' + (optIsEng ? ' ltr' : '');
+
+        const badge = document.createElement('span');
+        badge.className = 'opt-letter';
+        badge.textContent = optIsEng ? String.fromCharCode(65 + i) : letters[i];
+
+        const textSpan = document.createElement('span');
+        textSpan.textContent = label;
+
+        b.append(badge, textSpan);
+        b.onclick = () => chooseQuizAnswer(i, b);
+        body.appendChild(b);
+      });
+
+      const result = document.getElementById('quizResult');
+      result.innerHTML = '';
+      result.className = '';
+      quizLocked = false;
+    }
+
+    function chooseQuizAnswer(chosenIdx, chosenBtn) {
+      if (quizLocked) return;
+      quizLocked = true;
+      const [qText, opts, correctIdx, explanation] = activeQuiz.items[quizIndex];
+      const isCorrect = chosenIdx === correctIdx;
+
+      if (isCorrect) {
+        quizScore++;
+      } else {
+        quizMistakes.push({
+          question: qText,
+          chosen: opts[chosenIdx],
+          correct: opts[correctIdx],
+          explanation
+        });
+      }
+
+      document.querySelectorAll('#quizBody .quiz-option').forEach((b, i) => {
+        b.disabled = true;
+        if (i === correctIdx) {
+          b.classList.add('correct');
+          const badge = b.querySelector('.opt-letter');
+          if (badge) badge.textContent = '✓';
+        } else if (i === chosenIdx && !isCorrect) {
+          b.classList.add('wrong');
+          const badge = b.querySelector('.opt-letter');
+          if (badge) badge.textContent = '✕';
+        }
+      });
+
+      const result = document.getElementById('quizResult');
+      result.className = 'quiz-result ' + (isCorrect ? 'ok' : 'err');
+      result.innerHTML = '';
+
+      const title = document.createElement('b');
+      title.textContent = isCorrect ? 'إجابة صحيحة! 🌟' : 'مش مشكلة، نتعلم منها 💜';
+      const exp = document.createElement('p');
+      exp.style.margin = '6px 0 12px';
+      exp.textContent = explanation;
+
+      const nextBtn = document.createElement('button');
+      nextBtn.className = 'primary';
+      nextBtn.type = 'button';
+      nextBtn.textContent = quizIndex === activeQuiz.items.length - 1 ? 'عرض النتيجة' : 'السؤال التالي';
+      nextBtn.onclick = () => {
+        quizIndex++;
+        if (quizIndex < activeQuiz.items.length) renderQuizQuestion();
+        else showQuizScore();
+      };
+
+      result.append(title, exp, nextBtn);
+    }
+
+    function showQuizScore() {
+      const total = activeQuiz.items.length;
+      const pct = Math.round((quizScore / total) * 100);
+      document.getElementById('quizProgress').textContent = 'انتهى الاختبار';
+      document.getElementById('quizBar').style.width = '100%';
+      document.getElementById('quizBody').innerHTML = '';
+
+      const result = document.getElementById('quizResult');
+      result.className = 'quiz-result ' + (pct >= 70 ? 'ok' : '');
+      result.innerHTML = '';
+
+      const heading = document.createElement('h3');
+      heading.style.margin = '0 0 6px';
+      heading.textContent = `نتيجتك: ${quizScore} من ${total} (${pct}%)`;
+
+      const msg = document.createElement('p');
+      msg.style.margin = '0 0 12px';
+      msg.textContent =
+        pct >= 80 ? 'ممتاز يا توتة! كمّلي بنفس الحماس 🌷' :
+        pct >= 50 ? 'شغل جميل، راجعي الإجابات اللي فاتتك وجربي تاني.' :
+        'دي فرصة للمراجعة، ارجعي للنقاط الأساسية وجربي مرة تانية.';
+
+      result.append(heading, msg);
+
+      if (quizMistakes.length) {
+        const mistLabel = document.createElement('div');
+        mistLabel.style.cssText = 'font-weight:700;font-size:13.5px;margin-top:8px';
+        mistLabel.textContent = `مراجعة سريعة للأسئلة اللي فاتتك (${quizMistakes.length}):`;
+        const ul = document.createElement('ul');
+        ul.className = 'mistakes-list';
+        quizMistakes.forEach(m => {
+          const li = document.createElement('li');
+          li.className = 'mistake-item';
+          const qb = document.createElement('b');
+          qb.textContent = m.question;
+          const ans = document.createElement('div');
+          ans.className = 'mistake-ans';
+          ans.textContent = 'الإجابة الصحيحة: ' + m.correct;
+          const ex = document.createElement('div');
+          ex.className = 'quiz-small';
+          ex.textContent = m.explanation;
+          li.append(qb, ans, ex);
+          ul.appendChild(li);
+        });
+        result.append(mistLabel, ul);
+      }
+
+      const btnWrap = document.createElement('div');
+      btnWrap.style.cssText = 'display:flex;gap:8px;flex-wrap:wrap;margin-top:12px';
+      const retry = document.createElement('button');
+      retry.className = 'primary';
+      retry.type = 'button';
+      retry.textContent = 'إعادة الاختبار';
+      retry.onclick = () => openQuiz(activeQuizKey);
+      const done = document.createElement('button');
+      done.className = 'secondary';
+      done.type = 'button';
+      done.textContent = 'إنهاء';
+      done.onclick = closeQuiz;
+      btnWrap.append(retry, done);
+      result.appendChild(btnWrap);
+
+      saveQuizResult(activeQuizKey, quizScore, total);
+    }
+
+    // =========================================================================
+    // Quiz Stats Persistence (preserves existing totaQuizStats_v2 key)
+    // =========================================================================
+    function readQuizStats() {
+      try {
+        const data = JSON.parse(storageGet(TOTA_STATS_KEY, '{"correct":0,"wrong":0,"tests":0,"history":[],"subjects":{}}'));
+        return {
+          correct: Number(data.correct || 0),
+          wrong: Number(data.wrong || 0),
+          tests: Number(data.tests || 0),
+          history: Array.isArray(data.history) ? data.history : [],
+          subjects: data.subjects && typeof data.subjects === 'object' ? data.subjects : {}
+        };
+      } catch (e) {
+        return { correct: 0, wrong: 0, tests: 0, history: [], subjects: {} };
+      }
+    }
+
+    function saveQuizResult(key, correct, total) {
+      const s = readQuizStats();
+      const wrong = total - correct;
+      const entry = {
+        key,
+        title: quizBank[key]?.title || key,
+        correct,
+        wrong,
+        total,
+        pct: Math.round((correct / total) * 100),
+        date: new Date().toLocaleString('ar-EG')
+      };
+      s.correct += correct;
+      s.wrong += wrong;
+      s.tests += 1;
+      s.history.unshift(entry);
+      s.history = s.history.slice(0, 12);
+      s.subjects[key] = s.subjects[key] || { correct: 0, wrong: 0, tests: 0 };
+      s.subjects[key].correct += correct;
+      s.subjects[key].wrong += wrong;
+      s.subjects[key].tests += 1;
+      storageSet(TOTA_STATS_KEY, JSON.stringify(s));
+      renderQuizStats();
+    }
+
+    function renderQuizStats() {
+      const s = readQuizStats();
+      const total = s.correct + s.wrong;
+      const pct = total ? Math.round((s.correct / total) * 100) : 0;
+
+      document.getElementById('totalCorrect').textContent = s.correct;
+      document.getElementById('totalWrong').textContent = s.wrong;
+      document.getElementById('totalTests').textContent = s.tests;
+      document.getElementById('accuracyBar').style.width = pct + '%';
+      document.getElementById('accuracyText').textContent = total
+        ? `نسبة الإجابات الصحيحة: ${pct}% من ${total} إجابة`
+        : 'ابدئي أول اختبار علشان يظهر تقدمك هنا.';
+
+      const subjWrap = document.getElementById('subjectProgress');
+      subjWrap.innerHTML = '';
+      const entries = Object.entries(s.subjects);
+      if (entries.length) {
+        entries.forEach(([k, v]) => {
+          const n = v.correct + v.wrong;
+          const spct = n ? Math.round((v.correct / n) * 100) : 0;
+          const row = document.createElement('div');
+          row.className = 'subject-stat-row';
+          const name = document.createElement('span');
+          name.style.fontWeight = '700';
+          name.textContent = quizBank[k]?.title || k;
+          const val = document.createElement('span');
+          val.className = 'quiz-small';
+          val.textContent = `${v.correct} صح / ${v.wrong} غلط · ${spct}%`;
+          row.append(name, val);
+          subjWrap.appendChild(row);
+        });
+      }
+
+      const histWrap = document.getElementById('quizHistory');
+      histWrap.innerHTML = '';
+      if (!s.history.length) {
+        const empty = document.createElement('div');
+        empty.className = 'quiz-small';
+        empty.textContent = 'لا توجد نتائج بعد.';
+        histWrap.appendChild(empty);
+      } else {
+        s.history.forEach(x => {
+          const row = document.createElement('div');
+          row.className = 'history-row';
+          const t = document.createElement('b');
+          t.textContent = x.title;
+          const score = document.createElement('span');
+          score.style.cssText = 'font-weight:700;color:var(--purple)';
+          score.textContent = `${x.correct}/${x.total} (${x.pct}%)`;
+          const dt = document.createElement('small');
+          dt.className = 'quiz-small';
+          dt.textContent = x.date;
+          row.append(t, score, dt);
+          histWrap.appendChild(row);
+        });
+      }
+    }
+
+    function toggleClearConfirm(open) {
+      document.getElementById('clearConfirmBox').classList.toggle('open', open);
+    }
+
+    function confirmClearQuizHistory() {
+      try { localStorage.removeItem(TOTA_STATS_KEY); } catch (e) {}
+      toggleClearConfirm(false);
+      renderQuizStats();
+      showToast('تم مسح سجل النتائج من هذا الجهاز.');
+    }
+
+    // =========================================================================
+    // Keyboard shortcuts & Initialization
+    // =========================================================================
+    document.addEventListener('keydown', e => {
+      if (e.key === 'Escape') {
+        const quizOpen = document.getElementById('quizModal').classList.contains('open');
+        if (quizOpen) {
+          closeQuiz();
+          return;
+        }
+        const introHidden = document.getElementById('introScreen').classList.contains('hide');
+        if (!introHidden) closeIntro();
+      }
+    });
+
+    window.addEventListener('DOMContentLoaded', () => {
+      let seen = false;
+      try { seen = sessionStorage.getItem(TOTA_INTRO_SESSION_KEY) === '1'; } catch (e) {}
+      if (seen) {
+        document.getElementById('introScreen').classList.add('hide');
+      } else {
+        introTimer = window.setTimeout(closeIntro, 4200);
+      }
+
+      loadTasks();
+      renderTasks();
+      renderExamSchedule();
+      renderQuizStats();
+      buildQuickPool();
+      renderQuickQuestion();
+      document.getElementById('sessionCount').textContent = loadSessionCount();
+      drawTimer();
+      checkAIStatus();
+    });
+  </script>
+</body>
+</html>
