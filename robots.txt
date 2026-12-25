@@ -2,4 +2,4 @@ User-agent: *
 Allow: /
 Disallow: /api/
 
-Sitemap: https://eslamshola0080-max.github.io/tota-ai/sitemap.xml
+Sitemap: https://tota-ai-seven.vercel.app/sitemap.xml
