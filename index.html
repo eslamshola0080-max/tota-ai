@@ -34,6 +34,12 @@
     }
   }
   </script>
+  <link rel="manifest" href="/manifest.webmanifest">
+  <link rel="apple-touch-icon" sizes="180x180" href="/icons/apple-touch-icon.png">
+  <meta name="mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-title" content="Tota AI">
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
   <title>Tota AI | عالم توتة الدراسي</title>
   <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='18' fill='%2330245f'/%3E%3Ctext x='50%25' y='55%25' text-anchor='middle' dominant-baseline='middle' font-size='34'%3E%F0%9F%8E%93%3C/text%3E%3C/svg%3E">
   <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -249,6 +255,29 @@
       flex-wrap: wrap;
       gap: 8px;
       align-items: center;
+    }
+
+    .install-app-btn {
+      background: linear-gradient(110deg, #30245f, #654bc0);
+      color: #fff;
+      border: 1px solid rgba(255, 255, 255, 0.16);
+      padding: 7px 14px;
+      border-radius: 999px;
+      font-size: 13px;
+      font-weight: 700;
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      box-shadow: 0 6px 16px rgba(48, 36, 95, 0.2);
+    }
+
+    .install-app-btn:hover {
+      filter: brightness(1.07);
+      transform: translateY(-1px);
+    }
+
+    .install-app-btn[hidden] {
+      display: none;
     }
 
     .next-exam-pill {
@@ -1616,6 +1645,7 @@
       <div class="welcome-badges">
         <span class="tag tag-soft">الفرقة الأولى · شعبة عربي</span>
         <span class="next-exam-pill" id="nextExamPill">⏳ جاري حساب أقرب امتحان...</span>
+        <button class="install-app-btn" id="installAppBtn" type="button" onclick="installTotaApp()">📲 تثبيت كتطبيق</button>
       </div>
     </div>
 
@@ -2952,7 +2982,7 @@
       return /^[A-Za-z_"`']/.test((str || '').trim());
     }
 
-    function showToast(message, type = 'info') {
+    function showToast(message, type = 'info', duration = 3200) {
       const wrap = document.getElementById('toastWrap');
       if (!wrap) return;
       const el = document.createElement('div');
@@ -2964,7 +2994,7 @@
         el.style.transform = 'translateY(8px)';
         el.style.transition = 'all 0.22s ease';
         window.setTimeout(() => el.remove(), 250);
-      }, 3000);
+      }, duration);
     }
 
     // =========================================================================
@@ -4165,7 +4195,63 @@
       document.getElementById('sessionCount').textContent = loadSessionCount();
       drawTimer();
       checkAIStatus();
+      setupPWA();
     });
+
+    // =========================================================================
+    // PWA Installation & Service Worker (turns Tota AI into an installable app)
+    // =========================================================================
+    let deferredInstallPrompt = null;
+
+    function isStandaloneApp() {
+      return window.matchMedia('(display-mode: standalone)').matches || window.navigator.standalone === true;
+    }
+
+    function setupPWA() {
+      const btn = document.getElementById('installAppBtn');
+      if (isStandaloneApp() && btn) {
+        btn.hidden = true;
+      }
+
+      if ('serviceWorker' in navigator && (window.location.protocol === 'https:' || window.location.hostname === 'localhost' || window.location.hostname === '127.0.0.1')) {
+        navigator.serviceWorker.register('/sw.js').catch(() => {});
+      }
+
+      window.addEventListener('beforeinstallprompt', e => {
+        e.preventDefault();
+        deferredInstallPrompt = e;
+        if (btn && !isStandaloneApp()) {
+          btn.hidden = false;
+          btn.textContent = '📲 تثبيت التطبيق الآن';
+        }
+      });
+
+      window.addEventListener('appinstalled', () => {
+        deferredInstallPrompt = null;
+        if (btn) btn.hidden = true;
+        showToast('تم تثبيت تطبيق Tota AI على تليفونك! 💜', 'success');
+      });
+    }
+
+    async function installTotaApp() {
+      if (deferredInstallPrompt) {
+        deferredInstallPrompt.prompt();
+        const choice = await deferredInstallPrompt.userChoice.catch(() => null);
+        deferredInstallPrompt = null;
+        if (choice && choice.outcome === 'accepted') {
+          showToast('جاري تثبيت تطبيق Tota AI... 🎉', 'success');
+        }
+        return;
+      }
+
+      const ua = navigator.userAgent || '';
+      const isIOS = /iPad|iPhone|iPod/.test(ua) && !window.MSStream;
+      if (isIOS) {
+        showToast('على آيفون: اضغطي زر المشاركة (Share) تحت في Safari ثم اختاري «إضافة إلى الشاشة الرئيسية». 📲', 'info', 6500);
+      } else {
+        showToast('على أندرويد: اضغطي الـ 3 نقط (⋮) فوق في Chrome ثم اختاري «تثبيت التطبيق» أو «إضافة إلى الشاشة الرئيسية». 📲', 'info', 6500);
+      }
+    }
   </script>
 </body>
 </html>
